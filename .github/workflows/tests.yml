@@ -1,0 +1,37 @@
+# Copyright (c) 2026 HookStep and contributors. THE LAST GOD.
+# SPDX-License-Identifier: MPL-2.0
+# This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
+# distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+# The tests that need no Unreal Engine, on GitHub's own machines. Never add a self-hosted runner to this repository: a pull
+# request from anybody would run on it. Never use pull_request_target here, for the same reason.
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tests:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "Linux, clang", os: ubuntu-latest, cxx: clang++ }
+          - { name: "Linux, g++", os: ubuntu-latest, cxx: g++ }
+          - { name: "macOS", os: macos-latest, cxx: clang++ }
+    env:
+      CXX: ${{ matrix.cxx }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Five foes round one hero
+        run: python3 try.py fight
+      - name: Every test
+        run: python3 try.py

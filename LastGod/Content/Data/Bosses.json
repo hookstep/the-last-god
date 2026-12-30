@@ -1,0 +1,1299 @@
+{
+ "Mardun": {
+  "mesh": "/Game/Characters/V06/Mardun/SKM_Mardun",
+  "anim": "/Game/Characters/V06/Drowned/ABP_Drowned",
+  "ownWeapon": true,
+  "bodyScale": [
+   1,
+   1,
+   1
+  ],
+  "scale": 2.4,
+  "key": {"color": [1.0, 0.86, 0.72], "candela": 260, "up": 290},
+  "rim": {"color": [0.62, 0.86, 1.0], "candela": 320},
+  "glow": {
+   "color": [
+    0.15,
+    0.5,
+    1.0
+   ],
+   "base": 2,
+   "peak": 18,
+   "light": 14
+  },
+  "hit": "mardunHit",
+  "auras": [
+  {
+   "event": "mardunMist",
+   "bone": "pelvis",
+   "scale": 0.6
+  }
+ ],
+  "parts": [
+   {
+    "mesh": "/Game/Bosses/SM_IceCrown_Mardun",
+    "bone": "head",
+    "at": [
+     0,
+     0,
+     12
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.5,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce",
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Mardun"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ShackleLink",
+    "bone": "spine_03",
+    "at": [
+     0,
+     22,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.2,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Mardun",
+     "Glow": "/Game/Bosses/Materials/MI_Glow_Shackle"
+    },
+    "weak": true
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShardsBig",
+    "bone": "clavicle_l",
+    "at": [
+     10,
+     -8,
+     10
+    ],
+    "rot": [
+     -30,
+     0,
+     15
+    ],
+    "scale": 0.8,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShardsBig",
+    "bone": "clavicle_r",
+    "at": [
+     -10,
+     -8,
+     10
+    ],
+    "rot": [
+     30,
+     0,
+     15
+    ],
+    "scale": 0.8,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShards",
+    "bone": "spine_02",
+    "at": [
+     0,
+     -20,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     55
+    ],
+    "scale": 1.0,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   }
+  ]
+ },
+ "Thornwarden": {
+  "mesh": "/Game/Characters/V06/Briar/SKM_Briar",
+  "anim": "/Game/Characters/V06/Briar/ABP_Briar",
+  "ownWeapon": true,
+  "bodyScale": [
+   1,
+   1,
+   1
+  ],
+  "scale": 2.1,
+  "glow": {
+   "color": [
+    1.0,
+    0.32,
+    0.05
+   ],
+   "base": 1.6,
+   "peak": 9,
+   "light": 12
+  },
+  "hit": "thornHit",
+  "auras": [
+   {
+    "event": "thornCore",
+    "bone": "spine_03",
+    "scale": 1.0
+   },
+   {
+    "event": "thornFire",
+    "bone": "clavicle_l",
+    "scale": 1.0
+   },
+   {
+    "event": "thornFire",
+    "bone": "clavicle_r",
+    "scale": 1.0
+   },
+   {
+    "event": "thornFire",
+    "bone": "head",
+    "scale": 0.7
+   }
+  ],
+  "parts": [
+   {
+    "mesh": "/Game/Bosses/SM_IronCage",
+    "bone": "spine_03",
+    "at": [
+     0,
+     18,
+     -4
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Thorn"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_EmberCore",
+    "bone": "spine_03",
+    "at": [
+     0,
+     18,
+     -4
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 0.9,
+    "materials": {
+     "Core": "/Game/Bosses/Materials/MI_Glow_Ember"
+    },
+    "weak": true
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornSpines",
+    "bone": "spine_03",
+    "at": [
+     0,
+     -20,
+     10
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.2,
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornHelm",
+    "bone": "head",
+    "at": [
+     0,
+     4,
+     -6
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Thorn",
+     "Glow": "/Game/Bosses/Materials/MI_Glow_Ember",
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "glowScale": 0.25
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "lowerarm_l",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.9,
+     1.1,
+     1.1
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "hand_l",
+    "t": 0.5
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "lowerarm_r",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.9,
+     1.1,
+     1.1
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "hand_r",
+    "t": 0.5
+   }
+  ]
+ },
+ "Veyr": {
+  "mesh": "/Game/Characters/V06/Hollow/SKM_Hollow",
+  "anim": "/Game/Characters/V06/Hollow/ABP_Hollow",
+  "ownWeapon": true,
+  "bodyScale": [
+   1,
+   1,
+   1
+  ],
+  "scale": 1.45,
+  "glow": {
+   "color": [
+    0.5,
+    0.8,
+    1.0
+   ],
+   "base": 2,
+   "peak": 12,
+   "light": 6
+  },
+  "hit": "veyrHit",
+  "auras": [
+   {
+    "event": "veyrFlame",
+    "bone": "spine_03",
+    "scale": 1.0
+   }
+  ],
+  "parts": [
+   {
+    "mesh": "/Game/Bosses/SM_HornHelm",
+    "bone": "head",
+    "at": [
+     0,
+     2,
+     4
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Veyr",
+     "Glow": "/Game/Bosses/Materials/MI_Glow_Hollow",
+     "Horn": "/Game/Bosses/Materials/MI_BossIron_Veyr"
+    },
+    "glowScale": 0.25
+   },
+   {
+    "mesh": "/Game/Bosses/SM_HollowChest",
+    "bone": "spine_03",
+    "at": [
+     0,
+     10,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Veyr",
+     "Glow": "/Game/Bosses/Materials/MI_Glow_Hollow"
+    },
+    "weak": true
+   }
+  ]
+ },
+ "Drowned": {
+  "body": "Drowned9",
+  "bodyScale": [1.0, 1.0, 1.02],
+  "glow": {"color": [0.15, 0.9, 0.85], "base": 1, "peak": 12, "light": 0},
+  "hit": "drownedHit",
+  "parts": [],
+  "auras": []
+ },
+ "Veyr_v05": {
+  "scale": 2.35,
+  "body": "RaiderC",
+  "bodyScale": [
+   1.12,
+   1.12,
+   1.0
+  ],
+  "bodyMaterial": "/Game/Bosses/Materials/MI_BossIron_Veyr",
+  "glow": {
+   "color": [
+    0.5,
+    0.8,
+    1.0
+   ],
+   "base": 2,
+   "peak": 12,
+   "light": 6
+  },
+  "hit": "veyrHit",
+  "parts": [
+   {
+    "mesh": "/Game/Bosses/SM_HornHelm",
+    "bone": "head",
+    "at": [
+     0,
+     2,
+     -3
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Veyr",
+     "Glow": "/Game/Bosses/Materials/MI_Glow_Hollow",
+     "Horn": "/Game/Bosses/Materials/MI_BossIron_Veyr"
+    },
+    "glowScale": 0.25
+   },
+   {
+    "mesh": "/Game/Bosses/SM_HollowChest",
+    "bone": "spine_04",
+    "at": [
+     0,
+     8,
+     -2
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.15,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Veyr",
+     "Glow": "/Game/Bosses/Materials/MI_Glow_Hollow"
+    },
+    "weak": true
+   },
+   {
+    "mesh": "/Game/Bosses/SM_Pauldron",
+    "bone": "upperarm_l",
+    "at": [
+     3,
+     0,
+     6
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.35,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Veyr"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_Pauldron",
+    "bone": "upperarm_r",
+    "at": [
+     -3,
+     0,
+     6
+    ],
+    "rot": [
+     0,
+     180,
+     0
+    ],
+    "scale": 1.35,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Veyr"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_FrozenCloak",
+    "bone": "spine_05",
+    "at": [
+     0,
+     -9,
+     8
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.05,
+     0.9,
+     0.92
+    ],
+    "materials": {
+     "Water": "/Game/Materials/MI_EnvCloth",
+     "Ice": "/Game/Bosses/Materials/MI_BossIron_Veyr"
+    }
+   }
+  ],
+  "auras": [
+   {
+    "event": "veyrFlame",
+    "bone": "spine_04",
+    "scale": 1.0
+   }
+  ]
+ },
+ "Mardun_v05": {
+  "scale": 3.0,
+  "body": "RaiderA",
+  "bodyScale": [
+   1.16,
+   1.16,
+   1.0
+  ],
+  "bodyMaterial": "/Game/Bosses/Materials/MI_BlackWater",
+  "glow": {
+   "color": [
+    0.15,
+    0.5,
+    1.0
+   ],
+   "base": 2,
+   "peak": 18,
+   "light": 14
+  },
+  "hit": "mardunHit",
+  "parts": [
+   {
+    "mesh": "/Game/Bosses/SM_IceCrown",
+    "bone": "head",
+    "at": [
+     0,
+     1,
+     17
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.9,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce",
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Mardun"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ShackleLink",
+    "bone": "spine_05",
+    "at": [
+     0,
+     15,
+     -6
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.35,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Mardun",
+     "Glow": "/Game/Bosses/Materials/MI_Glow_Shackle"
+    },
+    "weak": true
+   },
+   {
+    "mesh": "/Game/Bosses/SM_FrozenCloak",
+    "bone": "spine_05",
+    "at": [
+     0,
+     -12,
+     8
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     1.05,
+     1.0,
+     0.72
+    ],
+    "materials": {
+     "Water": "/Game/Bosses/Materials/MI_BlackWater",
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShards",
+    "bone": "clavicle_l",
+    "at": [
+     12,
+     -4,
+     6
+    ],
+    "rot": [
+     -35,
+     0,
+     0
+    ],
+    "scale": 1.8,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShards",
+    "bone": "clavicle_r",
+    "at": [
+     -12,
+     -4,
+     6
+    ],
+    "rot": [
+     35,
+     0,
+     0
+    ],
+    "scale": 1.8,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShardsBig",
+    "bone": "spine_04",
+    "at": [
+     0,
+     -16,
+     4
+    ],
+    "rot": [
+     0,
+     0,
+     40
+    ],
+    "scale": 1.0,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShards",
+    "bone": "spine_02",
+    "at": [
+     0,
+     -14,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     55
+    ],
+    "scale": 0.9,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_Cuff",
+    "bone": "lowerarm_l",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.2,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Mardun"
+    },
+    "along": "hand_l",
+    "t": 0.72
+   },
+   {
+    "mesh": "/Game/Bosses/SM_Cuff",
+    "bone": "lowerarm_r",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.2,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Mardun"
+    },
+    "along": "hand_r",
+    "t": 0.72
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShards",
+    "bone": "lowerarm_l",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     -90,
+     0,
+     0
+    ],
+    "scale": 0.6,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    },
+    "along": "hand_l",
+    "t": 0.35
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShards",
+    "bone": "lowerarm_r",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     -90,
+     0,
+     0
+    ],
+    "scale": 0.6,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    },
+    "along": "hand_r",
+    "t": 0.35
+   },
+   {
+    "mesh": "/Game/Bosses/SM_Anchor",
+    "bone": "hand_r",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     90,
+     0
+    ],
+    "scale": 0.8,
+    "local": true,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Mardun",
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShardsBig",
+    "bone": "clavicle_l",
+    "at": [
+     10,
+     -6,
+     8
+    ],
+    "rot": [
+     -30,
+     0,
+     15
+    ],
+    "scale": 0.85,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IceShardsBig",
+    "bone": "clavicle_r",
+    "at": [
+     -10,
+     -6,
+     8
+    ],
+    "rot": [
+     30,
+     0,
+     15
+    ],
+    "scale": 0.85,
+    "materials": {
+     "Ice": "/Game/Bosses/Materials/MI_BossIce"
+    }
+   }
+  ],
+  "auras": [
+   {
+    "event": "mardunMist",
+    "bone": "spine_03",
+    "scale": 1.5
+   },
+   {
+    "event": "mardunMist",
+    "bone": "pelvis",
+    "scale": 2.1
+   },
+   {
+    "event": "mardunMist",
+    "bone": "head",
+    "scale": 1.2
+   },
+   {
+    "event": "mardunMist",
+    "bone": "hand_r",
+    "scale": 0.9
+   }
+  ]
+ },
+ "Thornwarden_v05": {
+  "scale": 2.5,
+  "body": "RaiderC",
+  "bodyScale": [
+   1.2,
+   1.2,
+   1.0
+  ],
+  "bodyMaterial": "/Game/Bosses/Materials/MI_BossIron_Thorn",
+  "glow": {
+   "color": [
+    1.0,
+    0.32,
+    0.05
+   ],
+   "base": 1.6,
+   "peak": 9,
+   "light": 12
+  },
+  "hit": "thornHit",
+  "parts": [
+   {
+    "mesh": "/Game/Bosses/SM_ThornHelm",
+    "bone": "head",
+    "at": [
+     0,
+     2,
+     -3
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.3,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Thorn",
+     "Glow": "/Game/Bosses/Materials/MI_Glow_Ember",
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "glowScale": 0.25
+   },
+   {
+    "mesh": "/Game/Bosses/SM_IronCage",
+    "bone": "spine_04",
+    "at": [
+     0,
+     13,
+     -2
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.15,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Thorn"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_EmberCore",
+    "bone": "spine_04",
+    "at": [
+     0,
+     13,
+     -2
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.0,
+    "materials": {
+     "Core": "/Game/Bosses/Materials/MI_Glow_Ember"
+    },
+    "weak": true
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornSpines",
+    "bone": "spine_04",
+    "at": [
+     0,
+     -14,
+     6
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.1,
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornSpines",
+    "bone": "clavicle_l",
+    "at": [
+     8,
+     -4,
+     6
+    ],
+    "rot": [
+     -45,
+     0,
+     0
+    ],
+    "scale": 0.55,
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornSpines",
+    "bone": "clavicle_r",
+    "at": [
+     -8,
+     -4,
+     6
+    ],
+    "rot": [
+     45,
+     0,
+     0
+    ],
+    "scale": 0.55,
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_Pauldron",
+    "bone": "upperarm_l",
+    "at": [
+     3,
+     0,
+     6
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": 1.25,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Thorn"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_Pauldron",
+    "bone": "upperarm_r",
+    "at": [
+     -3,
+     0,
+     6
+    ],
+    "rot": [
+     0,
+     180,
+     0
+    ],
+    "scale": 1.25,
+    "materials": {
+     "Iron": "/Game/Bosses/Materials/MI_BossIron_Thorn"
+    }
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "upperarm_l",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.7,
+     0.9,
+     0.9
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "lowerarm_l",
+    "t": 0.5
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "upperarm_r",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.7,
+     0.9,
+     0.9
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "lowerarm_r",
+    "t": 0.5
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "lowerarm_l",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.6,
+     0.75,
+     0.75
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "hand_l",
+    "t": 0.5
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "lowerarm_r",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.6,
+     0.75,
+     0.75
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "hand_r",
+    "t": 0.5
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "thigh_l",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.95,
+     1.15,
+     1.15
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "calf_l",
+    "t": 0.5
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "thigh_r",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.95,
+     1.15,
+     1.15
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "calf_r",
+    "t": 0.5
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "calf_l",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.9,
+     0.95,
+     0.95
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "foot_l",
+    "t": 0.45
+   },
+   {
+    "mesh": "/Game/Bosses/SM_ThornWrap",
+    "bone": "calf_r",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "rot": [
+     0,
+     0,
+     0
+    ],
+    "scale": [
+     0.9,
+     0.95,
+     0.95
+    ],
+    "materials": {
+     "Thorn": "/Game/Bosses/Materials/MI_Thorn"
+    },
+    "along": "foot_r",
+    "t": 0.45
+   }
+  ],
+  "auras": [
+   {
+    "event": "thornCore",
+    "bone": "spine_04",
+    "scale": 1.0
+   },
+   {
+    "event": "thornFire",
+    "bone": "clavicle_l",
+    "scale": 1.0
+   },
+   {
+    "event": "thornFire",
+    "bone": "clavicle_r",
+    "scale": 1.0
+   },
+   {
+    "event": "thornFire",
+    "bone": "head",
+    "scale": 0.7
+   },
+   {
+    "event": "thornFire",
+    "bone": "spine_03",
+    "scale": 1.2
+   }
+  ]
+ },
+ "Raider0": {
+  "mesh": "/Game/Characters/V06/Ashblade/SKM_Ashblade",
+  "anim": "/Game/Characters/V06/Ashblade/ABP_Ashblade",
+  "ownWeapon": true,
+  "bodyScale": [
+   1,
+   1,
+   1
+  ],
+  "glow": {
+   "color": [
+    1.0,
+    0.4,
+    0.1
+   ],
+   "base": 0.5,
+   "peak": 4,
+   "light": 0
+  }
+ },
+ "Raider1": {
+  "mesh": "/Game/Characters/V06/Ashguard/SKM_Ashguard",
+  "anim": "/Game/Characters/V06/Ashguard/ABP_Ashguard",
+  "ownWeapon": true,
+  "bodyScale": [
+   1,
+   1,
+   1
+  ],
+  "glow": {
+   "color": [
+    1.0,
+    0.4,
+    0.1
+   ],
+   "base": 0.5,
+   "peak": 4,
+   "light": 0
+  }
+ },
+ "Raider2": {
+  "mesh": "/Game/Characters/V06/Ashmaid/SKM_Ashmaid",
+  "anim": "/Game/Characters/V06/Ashmaid/ABP_Ashmaid",
+  "ownWeapon": true,
+  "bodyScale": [
+   1,
+   1,
+   1
+  ],
+  "glow": {
+   "color": [
+    1.0,
+    0.4,
+    0.1
+   ],
+   "base": 0.5,
+   "peak": 4,
+   "light": 0
+  }
+ },
+ "Hunter": {
+  "body": "Wickeye10",
+  "ownWeapon": true,
+  "bodyScale": [1, 1, 1],
+  "glow": {"color": [1.0, 0.5, 0.12], "base": 0.5, "peak": 4, "light": 0}
+ },
+ "Raider0_gen": {
+  "mesh": "/Game/Characters/Gen/Ashblade2/SKM_Ashblade2",
+  "anim": "/Game/Characters/V06/Ashblade/ABP_Ashblade",
+  "ownWeapon": true,
+  "bodyScale": [
+   1,
+   1,
+   1
+  ],
+  "glow": {
+   "color": [
+    1.0,
+    0.4,
+    0.1
+   ],
+   "base": 0.5,
+   "peak": 4,
+   "light": 0
+  }
+ }
+}

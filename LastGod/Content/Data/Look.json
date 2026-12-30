@@ -1,0 +1,201 @@
+{
+ "CVars": {
+  "r.ScreenPercentage": 70,
+  "r.ReflectionMethod": 2,
+  "r.VolumetricFog.GridPixelSize": 16,
+  "r.VolumetricFog.GridSizeZ": 64,
+  "r.Shadow.Virtual.ResolutionLodBiasDirectional": 1.0,
+  "r.TranslucencyLightingVolume": 0,
+  "r.Lumen.ScreenProbeGather.DownsampleFactor": 24,
+  "r.Lumen.ScreenProbeGather.TracingOctahedronResolution": 6
+ },
+ "Sun": {
+  "Intensity": 13.0,
+  "LightColor": [
+   236,
+   242,
+   255,
+   255
+  ],
+  "LightSourceAngle": 10.0,
+  "VolumetricScatteringIntensity": 1.2,
+  "Rotation": [
+   -34,
+   150,
+   0
+  ],
+  "ContactShadowLength": 0.2,
+  "bEnableLightShaftBloom": true,
+  "BloomScale": 0.12,
+  "BloomThreshold": 0.0,
+  "bEnableLightShaftOcclusion": true,
+  "OcclusionMaskDarkness": 0.55,
+  "LightFunctionMaterial": "/Game/Materials/M_LF_Clouds.M_LF_Clouds"
+ },
+ "SkyLight": {
+  "Intensity": 1.5,
+  "LowerHemisphereColor": [
+   0.42,
+   0.5,
+   0.62,
+   1.0
+  ]
+ },
+ "Fog": {
+  "FogDensity": 0.11,
+  "FogHeightFalloff": 0.12,
+  "FogInscatteringLuminance": [
+   0.62,
+   0.68,
+   0.78,
+   1.0
+  ],
+  "StartDistance": 1400,
+  "FogMaxOpacity": 0.8,
+  "VolumetricFogExtinctionScale": 0.7,
+  "VolumetricFogAlbedo": [
+   214,
+   224,
+   236,
+   255
+  ],
+  "FogCutoffDistance": 30000,
+  "VolumetricFogScatteringDistribution": 0.72,
+  "SecondFogData": "(FogDensity=0.03,FogHeightFalloff=0.01,FogHeightOffset=1500)"
+ },
+ "Atmosphere": {
+  "MieScatteringScale": 0.012,
+  "MieAnisotropy": 0.55
+ },
+ "PostProcess": {
+  "AutoExposureMethod": "AEM_Histogram",
+  "AutoExposureMinBrightness": 1.0,
+  "AutoExposureMaxBrightness": 3.0,
+  "AutoExposureBias": 0.75,
+  "BloomIntensity": 0.4,
+  "BloomThreshold": -1.0,
+  "VignetteIntensity": 0.6,
+  "FilmGrainIntensity": 0.12,
+  "SceneFringeIntensity": 0.25,
+  "ColorSaturation": [
+   0.78,
+   0.8,
+   0.84,
+   1.0
+  ],
+  "ColorContrast": [
+   1.2,
+   1.2,
+   1.2,
+   1.0
+  ],
+  "ColorGainShadows": [
+   0.86,
+   0.97,
+   1.1,
+   1.0
+  ],
+  "ColorOffsetShadows": [
+   -0.012,
+   -0.008,
+   -0.004,
+   0.0
+  ],
+  "ColorGainHighlights": [
+   0.95,
+   0.93,
+   0.9,
+   1.0
+  ],
+  "ColorSaturationHighlights": [
+   0.85,
+   0.85,
+   0.85,
+   1.0
+  ],
+  "FilmSlope": 0.86,
+  "FilmToe": 0.62,
+  "FilmShoulder": 0.4,
+  "AmbientOcclusionIntensity": 0.95,
+  "MotionBlurAmount": 0.0,
+  "WhiteTemp": 6500,
+  "ColorGain": [
+   0.97,
+   1.0,
+   0.98,
+   1.0
+  ],
+  "AmbientOcclusionRadius": 180.0,
+  "IndirectLightingIntensity": 1.4,
+  "LocalExposureHighlightContrastScale": 0.4,
+  "LocalExposureShadowContrastScale": 0.7,
+  "AutoExposureSpeedDown": 8.0,
+  "AutoExposureSpeedUp": 2.0
+ },
+ "Camera": {
+  "Fov": 44,
+  "FovCombat": 46,
+  "FovSprint": 50,
+  "PivotHeight": 145,
+  "Shoulder": 55,
+  "ExploreDistance": 240,
+  "CombatDistance": 265,
+  "SprintDistance": 235,
+  "DefaultPitch": -8,
+  "RollKick": 0.9,
+  "PushIn": 0.22
+ },
+ "LocalLights": {
+  "CastShadows": false
+ },
+ "CharLights": {
+  "Rim": {
+   "Intensity": 14.0,
+   "LightColor": [
+    184,
+    209,
+    255,
+    255
+   ]
+  },
+  "Key": {
+   "Intensity": 3.0,
+   "LightColor": [
+    255,
+    222,
+    186,
+    255
+   ]
+  },
+  "Fill": {
+   "Intensity": 1.1
+  }
+ },
+ "Mobile": {
+  "Sun": {
+   "DynamicShadowDistanceMovableLight": 4000.0,
+   "DynamicShadowCascades": 1
+  },
+  "SkyLight": {
+   "Intensity": 1.8
+  },
+  "PostProcess": {
+   "FilmGrainIntensity": 0.0,
+   "SceneFringeIntensity": 0.0,
+   "ColorOffsetShadows": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "VignetteIntensity": 0.4,
+   "AutoExposureBias": 0.15,
+   "AutoExposureSpeedDown": 8.0,
+   "AutoExposureSpeedUp": 2.0
+  },
+  "CVars": {
+   "r.ScreenPercentage": 100,
+   "r.ReflectionMethod": 0
+  }
+ }
+}

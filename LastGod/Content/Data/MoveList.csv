@@ -1,0 +1,43 @@
+Name,Group,Key
+0,Traversal,jump
+1,Traversal,double
+2,Traversal,glide
+3,Cinder Tethers,L1
+4,Cinder Tethers,L2
+5,Cinder Tethers,L3
+6,Cinder Tethers,L4
+7,Cinder Tethers,L5
+8,Cinder Tethers,H1
+9,Cinder Tethers,H2
+10,Cinder Tethers,H3
+11,Cinder Tethers,RP
+12,Cinder Tethers,AR
+13,Cinder Tethers,BL
+14,Cinder Tethers,DR
+15,Cinder Tethers,CY
+16,Cinder Tethers,UD
+17,Cinder Tethers,TP
+18,In the air,A1
+19,In the air,A2
+20,In the air,A3
+21,In the air,AJ
+22,In the air,AK
+23,In the air,SF
+24,In the air,SH
+25,Grabs,GB
+26,Grabs,GH
+27,Grabs,GC
+28,Grabs,PB
+29,Defense,roll
+30,Defense,slip
+31,Defense,sidestep
+32,Defense,guard
+33,Defense,parry
+34,Ember powers,EM
+35,Ember powers,ER
+36,Ember powers,EP
+37,Ember powers,surge
+38,Rage,fury
+39,Part 1 (story),SW
+40,Part 1 (story),HA
+41,Part 1 (story),UT

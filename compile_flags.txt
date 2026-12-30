@@ -1,0 +1,3 @@
+-std=c++17
+-ILastGod/Source/LastGod/Public
+-ITests

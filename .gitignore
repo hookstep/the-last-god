@@ -1,0 +1,55 @@
+# Unreal's own output
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/**/FileOpenOrder/
+*.PackageVersionCounter
+*.sln
+*.xcodeproj
+*.xcworkspace
+.vs/
+.vscode/
+.idea/
+
+# built files
+*.a
+*.o
+*.so
+*.dll
+*.dylib
+*.lib
+*.aab
+*.apk
+*.ipa
+
+# art is not part of this repository
+*.uasset
+*.umap
+*.wav
+*.mp4
+*.fbx
+*.blend
+
+# keys, profiles and your own settings: never in git
+*.keystore
+*.jks
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+*.provisionprofile
+.env
+.env.*
+.dev.vars
+google-services.json
+GoogleService-Info.plist
+UserEngine.ini
+UserGame.ini
+
+# written by Tools/merge_phone_rules.py: most of it is the engine's
+LastGod/Config/Android/AndroidDeviceProfiles.ini
+
+__pycache__/
+*.pyc
+.DS_Store

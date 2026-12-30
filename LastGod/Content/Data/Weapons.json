@@ -1,0 +1,27 @@
+{
+  "hammer": {
+    "mesh": "/Game/Characters/V06/Hollow/SKM_Hollow",
+    "slot": "M04_Hammer_skin04",
+    "bone": "weapon_r",
+    "socket": "hand_r",
+    "scale": 0.35,
+    "offset": [
+      0,
+      -38,
+      0
+    ],
+    "rot": [
+      0,
+      0,
+      0
+    ],
+    "skins": [
+      {
+        "id": "warden",
+        "name": "The Warden's Hammer",
+        "material": "/Game/Bosses/Materials/MI_BossIron_Veyr.MI_BossIron_Veyr",
+        "paid": false
+      }
+    ]
+  }
+}

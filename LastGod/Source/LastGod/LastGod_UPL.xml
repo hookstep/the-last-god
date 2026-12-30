@@ -1,0 +1,360 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2026 HookStep and contributors. THE LAST GOD.
+     SPDX-License-Identifier: MPL-2.0
+     This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
+     distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. -->
+<!-- the Play In-App Updates prompt (com.google.android.play:app-update): flexible by default, immediate for a
+     release of priority 4-5 (the rule is LGCore/LGUpdateRule.h, called through nativeLGUpdateChoose); a flexible download
+     installs when the game is put away (onStop) or on the next launch. LGUpdate.cpp asks once per launch. -->
+<!-- the Play In-App Review prompt (com.google.android.play:review). Google Play decides whether the card actually shows. -->
+<root xmlns:android="http://schemas.android.com/apk/res/android">
+	<!-- the engine's GameActivity imports Play Games v1's Games class, which Play Games v2 22.x no longer has: an empty
+	     stand-in (Android/Java/com/google/android/gms/games/Games.java) keeps that unused import compiling -->
+	<prebuildCopies>
+		<copyFile src="$S(PluginDir)/Android/Java/com/google/android/gms/games/Games.java" dst="$S(BuildDir)/src/com/google/android/gms/games/Games.java" />
+		<copyFile src="$S(PluginDir)/Android/res/values/lg_games.xml" dst="$S(BuildDir)/res/values/lg_games.xml" />
+	</prebuildCopies>
+	<settingsGradleAdditions>
+		<insert>
+// Play asset packs per merged chapter (LGPacks.cpp, rules in LGCore/LGTier.h). Book One is told in three
+// chapters and an epilogue; merged Chapter One (village, gorge, Cinderwood) and the Epilogue (village) are in the OBB.
+//   ch2     fast-follow: merged Chapter Two's maps (Stormteeth, Kessa, Undernight) = pakchunk2; Play downloads it right
+//           after the install, every phone; not counted in the size the store lists
+//   ch3     on-demand: merged Chapter Three's maps (Long Hall, Hallowmount, Starwound) = pakchunk3; the game asks for it
+//           once the player reaches Chapter Two (LGCore::Tier::ShouldFetch), so it is there before it is needed
+//   ch2_hd, ch3_hd  on-demand: the same chapters from the high texture cook (Saved/TierHD/paks), capable phones only
+//   lgtier  on-demand: the high texture cook of chunk 0, mounted at order 102 over the OBB's pakchunk0, capable phones
+// Packs are rebuilt from scratch every package; stale module folders from older layouts are removed first.
+def lgSaved = new File("</insert><insertValue value="$S(PluginDir)"/><insert>/../../Saved").getCanonicalFile()
+def lgStaged = new File(lgSaved, "StagedBuilds/Android_ASTC/LastGod/Content/Paks")
+def lgHD = new File(lgSaved, "TierHD/paks")
+["on-demand", "fast-follow"].each { d -> def r = new File(settingsDir, "assetpacks/" + d); if (r.exists()) r.eachDir { if (it.name.startsWith("ch") || it.name == "lgtier") it.deleteDir() } }
+def lgPack = { String name, String delivery, File srcDir, String srcBase, String dstDir, String dstBase ->
+	def mod = new File(new File(settingsDir, "assetpacks/" + delivery), name)
+	if (mod.exists()) mod.deleteDir()
+	def files = ["pak", "utoc", "ucas"].collect { new File(srcDir, srcBase + "." + it) }
+	if (!files.every { it.exists() }) { println "LGPacks: " + name + " skipped (no " + srcBase + " in " + srcDir + ")"; return }
+	def dst = new File(mod, "src/main/assets/" + dstDir)
+	dst.mkdirs()
+	["pak", "utoc", "ucas"].each { ext -> java.nio.file.Files.copy(new File(srcDir, srcBase + "." + ext).toPath(), new File(dst, dstBase + "." + ext).toPath(), java.nio.file.StandardCopyOption.REPLACE_EXISTING) }
+	new File(mod, "build.gradle").text = """apply plugin: 'com.android.asset-pack'
+
+assetPack {
+	packName = "${name}"
+	dynamicDelivery {
+		deliveryType = "${delivery}"
+	}
+}"""
+	include ':assetpacks:' + delivery + ':' + name
+	println "LGPacks: " + name + " (" + delivery + ") from " + srcDir + "/" + srcBase
+}
+lgPack("ch2", "fast-follow", lgStaged, "pakchunk2-Android_ASTC", "paks", "pakchunk2-Android_ASTC")
+lgPack("ch3", "on-demand", lgStaged, "pakchunk3-Android_ASTC", "paks", "pakchunk3-Android_ASTC")
+// (the _hd copies live under hd/: Play keeps every pack's assets in one namespace, so ch3 and ch3_hd cannot both hold paks/pakchunk3)
+(2..3).each { n -> lgPack("ch" + n + "_hd", "on-demand", lgHD, "pakchunk" + n + "-Android_ASTC", "hd", "pakchunk" + n + "-Android_ASTC") }
+lgPack("lgtier", "on-demand", lgHD, "pakchunk0-Android_ASTC", "hd", "pakchunk0-Android_ASTC_P")
+		</insert>
+	</settingsGradleAdditions>
+	<buildGradleAdditions>
+		<insert>
+// the asset packs' containers are stored uncompressed (settingsGradleAdditions above)
+android {
+	androidResources {
+		noCompress 'pak', 'utoc', 'ucas'
+	}
+}
+		</insert>
+		<insert>
+dependencies {
+	implementation 'com.google.android.play:review:2.0.2'
+	implementation 'com.google.android.play:app-update:2.1.0'
+	// (androidx.activity 1.1.0 and androidx.fragment 1.2.0 are outdated; both are pulled by the
+	// engine's appcompat 1.2.0): current releases, forced so the old ones cannot win through another library
+	implementation 'androidx.activity:activity:1.11.0'
+	implementation 'androidx.fragment:fragment:1.8.9'
+	implementation 'androidx.appcompat:appcompat:1.7.1'
+	// (and the engine's Google sign-in library, 20.7.0, to its current release)
+	implementation 'com.google.android.gms:play-services-auth:21.4.0'
+	// (the older support libraries the engine's set pulls in, at 1.1.0 and 1.2.0, to current releases)
+	implementation 'androidx.concurrent:concurrent-futures:1.3.0'
+	implementation 'androidx.loader:loader:1.2.0'
+	implementation 'androidx.vectordrawable:vectordrawable:1.2.0'
+	implementation 'androidx.vectordrawable:vectordrawable-animated:1.2.0'
+	implementation 'androidx.tracing:tracing:1.3.0'
+	implementation 'androidx.customview:customview:1.2.0'
+}
+configurations.all {
+	resolutionStrategy {
+		force 'androidx.activity:activity:1.11.0'
+		force 'androidx.fragment:fragment:1.8.9'
+		force 'androidx.appcompat:appcompat:1.7.1'
+		force 'com.google.android.gms:play-services-auth:21.4.0'
+		force 'androidx.concurrent:concurrent-futures:1.3.0'
+		force 'androidx.loader:loader:1.2.0'
+		force 'androidx.vectordrawable:vectordrawable:1.2.0'
+		force 'androidx.vectordrawable:vectordrawable-animated:1.2.0'
+		force 'androidx.tracing:tracing:1.3.0'
+		force 'androidx.customview:customview:1.2.0'
+	}
+}
+		</insert>
+	</buildGradleAdditions>
+	<gameActivityImportAdditions>
+		<insert>
+import com.google.android.play.core.review.ReviewManager;
+import com.google.android.play.core.review.ReviewManagerFactory;
+import com.google.android.play.core.appupdate.AppUpdateInfo;
+import com.google.android.play.core.appupdate.AppUpdateManager;
+import com.google.android.play.core.appupdate.AppUpdateManagerFactory;
+import com.google.android.play.core.appupdate.AppUpdateOptions;
+import com.google.android.play.core.appupdate.testing.FakeAppUpdateManager;
+import com.google.android.play.core.install.InstallStateUpdatedListener;
+import com.google.android.play.core.install.model.AppUpdateType;
+import com.google.android.play.core.install.model.InstallStatus;
+import com.google.android.play.core.install.model.UpdateAvailability;
+		</insert>
+	</gameActivityImportAdditions>
+	<gameActivityClassAdditions>
+		<insert>
+	// (The shipped game's billing, integrity and Play Games code is not in this repository: the open LGShopRuntime and
+	// LGIntegrityRuntime never call it, and LGAccountRuntime asks for its methods as optional ones.)
+
+	// ---- the story reminder (LGReminderRuntime.cpp; rules in LGCore/LGReminder.h). One local notification through the
+	// engine's own LocalNotificationReceiver (already in the manifest, exported false): one fixed request code, so a new
+	// alarm replaces the one pending and a cancel finds it. Inexact (AlarmManager.set): about 20 hours, never to the minute
+	private static final int LG_REMINDER_ID = 4545;
+	private static final int LG_REMINDER_ASK = 47102;
+	private static final String LG_REMINDER_RECEIVER = "com.epicgames.unreal.LocalNotificationReceiver";
+
+	private android.app.PendingIntent LGReminderIntent(String Title, String Body, int Flags)
+	{
+		android.content.Intent I = new android.content.Intent().setClassName(this, LG_REMINDER_RECEIVER);
+		if (Title != null)
+		{
+			// (the receiver shows nothing unless all four are there)
+			I.putExtra("local-notification-ID", LG_REMINDER_ID);
+			I.putExtra("local-notification-title", Title);
+			I.putExtra("local-notification-body", Body);
+			I.putExtra("local-notification-action", "Continue");
+			I.putExtra("local-notification-activationEvent", "lg_reminder");
+		}
+		return android.app.PendingIntent.getBroadcast(this, LG_REMINDER_ID, I, Flags | android.app.PendingIntent.FLAG_IMMUTABLE);
+	}
+
+	public boolean AndroidThunkJava_LGReminderSchedule(long DelaySeconds, String Title, String Body)
+	{
+		try {
+			android.app.AlarmManager A = (android.app.AlarmManager) getSystemService(android.content.Context.ALARM_SERVICE);
+			if (A == null) return false;
+			android.app.PendingIntent P = LGReminderIntent(Title, Body, android.app.PendingIntent.FLAG_UPDATE_CURRENT);
+			A.set(android.app.AlarmManager.ELAPSED_REALTIME_WAKEUP, android.os.SystemClock.elapsedRealtime() + DelaySeconds * 1000L, P);
+			android.util.Log.i("LastGod", "LGReminder: alarm set in " + DelaySeconds + " s");
+			return true;
+		} catch (Throwable T) { android.util.Log.d("LastGod", "LGReminder: schedule failed: " + T); return false; }
+	}
+
+	public void AndroidThunkJava_LGReminderCancel()
+	{
+		try {
+			android.app.PendingIntent P = LGReminderIntent(null, null, android.app.PendingIntent.FLAG_NO_CREATE);
+			if (P != null)
+			{
+				android.app.AlarmManager A = (android.app.AlarmManager) getSystemService(android.content.Context.ALARM_SERVICE);
+				if (A != null) A.cancel(P);
+				P.cancel();
+			}
+			android.app.NotificationManager N = (android.app.NotificationManager) getSystemService(android.content.Context.NOTIFICATION_SERVICE);
+			if (N != null) N.cancel(LG_REMINDER_ID);
+		} catch (Throwable T) { android.util.Log.d("LastGod", "LGReminder: cancel failed: " + T); }
+	}
+
+	// 1 allowed, 0 not granted yet on Android 13+ (the game keeps its own "asked once" mark), -1 switched off by the player
+	public int AndroidThunkJava_LGReminderPermission()
+	{
+		try {
+			if (android.os.Build.VERSION.SDK_INT >= 33 &amp;&amp; checkSelfPermission("android.permission.POST_NOTIFICATIONS") != android.content.pm.PackageManager.PERMISSION_GRANTED)
+				return shouldShowRequestPermissionRationale("android.permission.POST_NOTIFICATIONS") || !getSharedPreferences("LGReminder", MODE_PRIVATE).getBoolean("asked", false) ? 0 : -1;
+			android.app.NotificationManager N = (android.app.NotificationManager) getSystemService(android.content.Context.NOTIFICATION_SERVICE);
+			return N != null &amp;&amp; N.areNotificationsEnabled() ? 1 : -1;
+		} catch (Throwable T) { return -1; }
+	}
+
+	public void AndroidThunkJava_LGReminderAsk()
+	{
+		runOnUiThread(new Runnable() {
+			public void run() {
+				try {
+					if (android.os.Build.VERSION.SDK_INT &lt; 33) return;
+					getSharedPreferences("LGReminder", MODE_PRIVATE).edit().putBoolean("asked", true).apply();
+					requestPermissions(new String[] { "android.permission.POST_NOTIFICATIONS" }, LG_REMINDER_ASK);
+				} catch (Throwable T) { android.util.Log.d("LastGod", "LGReminder: ask failed: " + T); }
+			}
+		});
+	}
+	// ---- in-app updates ----
+	public native int nativeLGUpdateChoose(int Availability, int Priority, boolean FlexibleOk, boolean ImmediateOk);
+	public native void nativeLGUpdateDeclined();
+	private static final int LG_UPDATE_REQUEST = 47101;
+	private AppUpdateManager LGUpdateManager = null;
+	private FakeAppUpdateManager LGUpdateFake = null;
+	private InstallStateUpdatedListener LGUpdateListener = null;
+	private boolean LGUpdateDownloaded = false;
+	private int LGUpdateFlowType = -1;
+
+	private void LGUpdateComplete(String Why)
+	{
+		if (LGUpdateManager == null || !LGUpdateDownloaded) return;
+		android.util.Log.i("LastGod", "LGUpdate: installing the downloaded update (" + Why + ")");
+		try {
+			LGUpdateManager.completeUpdate();
+			if (LGUpdateFake != null) { LGUpdateFake.installCompletes(); android.util.Log.i("LastGod", "LGUpdate: fake install completed"); }
+		} catch (Throwable T) { android.util.Log.d("LastGod", "LGUpdate: completeUpdate failed: " + T); }
+	}
+
+	private void LGUpdateStart(final AppUpdateInfo Info, final int Type)
+	{
+		try {
+			LGUpdateFlowType = Type;
+			LGUpdateManager.startUpdateFlowForResult(Info, this, AppUpdateOptions.newBuilder(Type).build(), LG_UPDATE_REQUEST);
+			android.util.Log.i("LastGod", "LGUpdate: " + (Type == AppUpdateType.IMMEDIATE ? "immediate" : "flexible") + " flow started (priority " + Info.updatePriority() + ", " + Info.clientVersionStalenessDays() + " days stale)");
+			if (LGUpdateFake != null)
+			{
+				// the QA run plays the player's side: accept, download, finish
+				if (Type == AppUpdateType.IMMEDIATE ? LGUpdateFake.isImmediateFlowVisible() : LGUpdateFake.isConfirmationDialogVisible())
+				{
+					LGUpdateFake.userAcceptsUpdate();
+					LGUpdateFake.downloadStarts();
+					LGUpdateFake.downloadCompletes();
+					android.util.Log.i("LastGod", "LGUpdate: fake " + (Type == AppUpdateType.IMMEDIATE ? "immediate" : "flexible") + " flow shown, accepted, downloaded");
+					if (Type == AppUpdateType.IMMEDIATE) { LGUpdateFake.installCompletes(); android.util.Log.i("LastGod", "LGUpdate: fake immediate install completed"); }
+				}
+				else android.util.Log.i("LastGod", "LGUpdate: fake flow not visible");
+			}
+		} catch (Throwable T) { android.util.Log.d("LastGod", "LGUpdate: flow failed: " + T); }
+	}
+
+	public void AndroidThunkJava_LGCheckUpdate(final int Fake, final int FakePriority, final boolean AskFlexible)
+	{
+		final GameActivity Activity = this;
+		runOnUiThread(new Runnable() {
+			public void run() {
+				try {
+					if (LGUpdateManager == null)
+					{
+						if (Fake != 0)
+						{
+							LGUpdateFake = new FakeAppUpdateManager(Activity);
+							int Code = 1;
+							try { android.content.pm.PackageInfo Pi = Activity.getPackageManager().getPackageInfo(Activity.getPackageName(), 0); Code = (int) Pi.getLongVersionCode(); } catch (Throwable T) {}
+							LGUpdateFake.setUpdateAvailable(Code + 1);
+							LGUpdateFake.setUpdatePriority(FakePriority);
+							LGUpdateFake.setClientVersionStalenessDays(Fake == 2 ? 9 : 2);
+							LGUpdateManager = LGUpdateFake;
+						}
+						else LGUpdateManager = AppUpdateManagerFactory.create(Activity);
+						LGUpdateListener = State -> {
+							android.util.Log.i("LastGod", "LGUpdate: install status " + State.installStatus());
+							if (State.installStatus() == InstallStatus.DOWNLOADED)
+							{
+								LGUpdateDownloaded = true;
+								// (the QA run installs at once; for a player it waits until the game is put away, so a fight is never cut)
+								if (LGUpdateFake != null) LGUpdateComplete("fake download finished");
+							}
+						};
+						LGUpdateManager.registerListener(LGUpdateListener);
+					}
+					LGUpdateManager.getAppUpdateInfo().addOnSuccessListener(Info -> {
+						// a flexible download that finished while the game was away: install it now, before play starts
+						if (Info.installStatus() == InstallStatus.DOWNLOADED) { LGUpdateDownloaded = true; LGUpdateComplete("downloaded earlier"); return; }
+						int Flow = 0;
+						try { Flow = nativeLGUpdateChoose(Info.updateAvailability(), Info.updatePriority(), Info.isUpdateTypeAllowed(AppUpdateType.FLEXIBLE) &amp;&amp; AskFlexible, Info.isUpdateTypeAllowed(AppUpdateType.IMMEDIATE)); }
+						catch (Throwable T) { android.util.Log.d("LastGod", "LGUpdate: rule not linked: " + T); }
+						android.util.Log.i("LastGod", "LGUpdate: availability " + Info.updateAvailability() + ", priority " + Info.updatePriority() + ", flow " + (Flow == 2 ? "immediate" : Flow == 1 ? "flexible" : "none"));
+						if (Flow == 2) LGUpdateStart(Info, AppUpdateType.IMMEDIATE);
+						else if (Flow == 1) LGUpdateStart(Info, AppUpdateType.FLEXIBLE);
+					}).addOnFailureListener(E -> android.util.Log.d("LastGod", "LGUpdate: Play not reachable: " + E));
+				} catch (Throwable T) { android.util.Log.d("LastGod", "LGUpdate: check failed: " + T); }
+			}
+		});
+	}
+
+	public void AndroidThunkJava_LGRequestReview()
+	{
+		final android.app.Activity Activity = this;
+		runOnUiThread(new Runnable() {
+			public void run() {
+				android.util.Log.i("LastGod", "LGReview: review flow requested");
+				try {
+					final ReviewManager Manager = ReviewManagerFactory.create(Activity);
+					Manager.requestReviewFlow().addOnCompleteListener(Task -> {
+						if (Task.isSuccessful()) { android.util.Log.i("LastGod", "LGReview: review flow launched"); Manager.launchReviewFlow(Activity, Task.getResult()); }
+						else android.util.Log.d("LastGod", "review flow not available");
+					});
+				} catch (Throwable T) { android.util.Log.d("LastGod", "review flow failed: " + T); }
+			}
+		});
+	}
+		</insert>
+	</gameActivityClassAdditions>
+	<gameActivityOnResumeAdditions>
+		<insert>
+		// an immediate update the player left mid-way is resumed; a flexible one downloaded meanwhile waits for onStop
+		if (LGUpdateManager != null)
+		{
+			try {
+				LGUpdateManager.getAppUpdateInfo().addOnSuccessListener(Info -> {
+					if (Info.updateAvailability() == UpdateAvailability.DEVELOPER_TRIGGERED_UPDATE_IN_PROGRESS &amp;&amp; LGUpdateFlowType == AppUpdateType.IMMEDIATE) LGUpdateStart(Info, AppUpdateType.IMMEDIATE);
+					if (Info.installStatus() == InstallStatus.DOWNLOADED) LGUpdateDownloaded = true;
+				});
+			} catch (Throwable T) { android.util.Log.d("LastGod", "LGUpdate: resume check failed: " + T); }
+		}
+		</insert>
+	</gameActivityOnResumeAdditions>
+	<gameActivityOnStopAdditions>
+		<insert>
+		// put away with a flexible update downloaded: Play installs it now, silently (no restart in front of the player)
+		LGUpdateComplete("the game was put away");
+		</insert>
+	</gameActivityOnStopAdditions>
+	<gameActivityOnActivityResultAdditions>
+		<insert>
+		if (requestCode == LG_UPDATE_REQUEST)
+		{
+			android.util.Log.i("LastGod", "LGUpdate: flow result " + resultCode);
+			if (resultCode != RESULT_OK &amp;&amp; LGUpdateFlowType == AppUpdateType.FLEXIBLE) { try { nativeLGUpdateDeclined(); } catch (Throwable T) {} }
+		}
+		</insert>
+	</gameActivityOnActivityResultAdditions>
+	<!-- Android Auto Backup of the save slots only (Saved/SaveGames: Part1.sav and Settings.sav), to the
+	     player's Google backup and to a new phone; no INTERNET permission needed (the system does the upload). The rules
+	     (Build/Android/res/xml) include nothing else, so caches, logs and the chapter / HD packs are left out. -->
+	<androidManifestUpdates>
+		<!-- Android must not freeze the old size when the player changes the display size (or a fold opens) while the game
+		     is open: on Android 12 to 14 it then laid its own round restart button on ATTACK, and one tap on it ended the game. The
+		     engine always writes android.supports_size_changes (BaseEngine.ini has bSupportSizeChanges=false), so the entry that is
+		     there is changed; a second one with the same name would not merge. No split screen: resizeableActivity stays false -->
+		<loopElements tag="meta-data">
+			<setStringFromAttribute result="LGSizeMetaName" tag="$" name="android:name"/>
+			<setBoolIsEqual result="bLGSizeMeta" arg1="$S(LGSizeMetaName)" arg2="android.supports_size_changes"/>
+			<if condition="bLGSizeMeta">
+				<true>
+					<addAttribute tag="$" name="android:value" value="true"/>
+				</true>
+			</if>
+		</loopElements>
+		<!-- the story reminder's notification (LGReminderRuntime.cpp); Android 13+ asks the player once, at the game's moment -->
+		<addPermission android:name="android.permission.POST_NOTIFICATIONS"/>
+		<addAttribute tag="application" name="android:allowBackup" value="true"/>
+		<addAttribute tag="application" name="android:fullBackupContent" value="@xml/lg_backup_rules"/>
+		<addAttribute tag="application" name="android:dataExtractionRules" value="@xml/lg_data_extraction_rules"/>
+		<loopElements tag="activity">
+			<setStringFromAttribute result="LGActivityName" tag="$" name="android:name"/>
+			<setBoolIsEqual result="bLGGame" arg1="$S(LGActivityName)" arg2="com.epicgames.unreal.GameActivity"/>
+			<if condition="bLGGame">
+				<true>
+					<addAttribute tag="$" name="android:configChanges" value="mcc|mnc|uiMode|density|screenSize|smallestScreenSize|screenLayout|orientation|keyboardHidden|keyboard|navigation|touchscreen|locale|fontScale|layoutDirection|colorMode|fontWeightAdjustment|grammaticalGender|assetsPaths"/>
+				</true>
+			</if>
+		</loopElements>
+	</androidManifestUpdates>
+</root>

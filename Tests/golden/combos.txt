@@ -1,0 +1,154 @@
+C kindling-5 Tethers 4
+E kindling-5 0 press L
+E kindling-5 0.05 release L
+E kindling-5 0.25 press L
+E kindling-5 0.3 release L
+E kindling-5 0.5 press L
+E kindling-5 0.55 release L
+E kindling-5 0.75 press L
+E kindling-5 0.8 release L
+E kindling-5 1 press L
+E kindling-5 1.05 release L
+L kindling-5 0 L1
+L kindling-5 0.35 L2
+L kindling-5 0.666667 L3
+L kindling-5 1.033333 L4
+L kindling-5 1.416667 L5
+L kindling-5 2.366667 -
+C kindling-mash Tethers 4
+E kindling-mash 0 press L
+E kindling-mash 0.05 release L
+E kindling-mash 0.05 press L
+E kindling-mash 0.1 release L
+E kindling-mash 0.1 press L
+E kindling-mash 0.15000000000000002 release L
+E kindling-mash 0.15 press L
+E kindling-mash 0.2 release L
+E kindling-mash 0.2 press L
+E kindling-mash 0.25 release L
+E kindling-mash 0.3 press L
+E kindling-mash 0.35 release L
+E kindling-mash 0.4 press L
+E kindling-mash 0.45 release L
+L kindling-mash 0 L1
+L kindling-mash 0.35 L2
+L kindling-mash 0.666667 L3
+L kindling-mash 1.316667 -
+C ashfall-3 Tethers 4
+E ashfall-3 0 press H
+E ashfall-3 0.05 release H
+E ashfall-3 0.4 press H
+E ashfall-3 0.45 release H
+E ashfall-3 0.8 press H
+E ashfall-3 0.8500000000000001 release H
+L ashfall-3 0 H1
+L ashfall-3 0.55 H2
+L ashfall-3 1.033333 H3
+L ashfall-3 2.316667 -
+C rising-pyre Tethers 4
+E rising-pyre 0 press L
+E rising-pyre 0.05 release L
+E rising-pyre 0.25 press L
+E rising-pyre 0.3 release L
+E rising-pyre 0.5 press H
+E rising-pyre 0.55 release H
+L rising-pyre 0 L1
+L rising-pyre 0.35 L2
+L rising-pyre 0.666667 RP
+L rising-pyre 1.533333 -
+C ashen-reap Tethers 4
+E ashen-reap 0 press L
+E ashen-reap 0.05 release L
+E ashen-reap 0.25 press L
+E ashen-reap 0.3 release L
+E ashen-reap 0.5 press L
+E ashen-reap 0.55 release L
+E ashen-reap 0.75 press H
+E ashen-reap 0.8 release H
+L ashen-reap 0 L1
+L ashen-reap 0.35 L2
+L ashen-reap 0.666667 L3
+L ashen-reap 1.033333 AR
+L ashen-reap 2.083333 -
+C brand-lance Tethers 4
+E brand-lance 0 press H
+E brand-lance 0.05 release H
+E brand-lance 0.35 press L
+E brand-lance 0.39999999999999997 release L
+L brand-lance 0 H1
+L brand-lance 0.55 BL
+L brand-lance 1.416667 -
+C cyclone-hold Tethers 4
+E cyclone-hold 0 press L
+E cyclone-hold 1.6 release L
+L cyclone-hold 0 L1
+L cyclone-hold 0.333333 CY
+L cyclone-hold 1.966667 -
+C cyclone-from-L2 Tethers 4
+E cyclone-from-L2 0 press L
+E cyclone-from-L2 0.05 release L
+E cyclone-from-L2 0.25 press L
+E cyclone-from-L2 1.5 release L
+L cyclone-from-L2 0 L1
+L cyclone-from-L2 0.35 L2
+L cyclone-from-L2 0.633333 CY
+L cyclone-from-L2 1.866667 -
+C updraft-hold Tethers 4
+E updraft-hold 0 press H
+E updraft-hold 0.9 release H
+L updraft-hold 0 H1
+L updraft-hold 0.333333 UD
+L updraft-hold 0.9 -
+C late-press-root Tethers 4
+E late-press-root 0 press L
+E late-press-root 0.05 release L
+E late-press-root 0.7 press L
+E late-press-root 0.75 release L
+L late-press-root 0 L1
+L late-press-root 0.6 -
+L late-press-root 0.7 L1
+L late-press-root 1.3 -
+C sword-string Sword 4
+E sword-string 0 press L
+E sword-string 0.05 release L
+E sword-string 0.6 press L
+E sword-string 0.65 release L
+E sword-string 1.2 press L
+E sword-string 1.25 release L
+L sword-string 0 a
+L sword-string 0.816667 b
+L sword-string 1.666667 c
+L sword-string 3.05 -
+C sword-heavy-hold Sword 4
+E sword-heavy-hold 0 press H
+E sword-heavy-hold 0.5 release H
+L sword-heavy-hold 0 heavy
+L sword-heavy-hold 0.333333 UDs
+L sword-heavy-hold 0.9 -
+C air-string Tethers 3
+E air-string 0 press jump
+E air-string 0.4 release jump
+E air-string 0.3 press L
+E air-string 0.35 release L
+E air-string 0.5 press L
+E air-string 0.55 release L
+E air-string 0.7 press L
+E air-string 0.75 release L
+G air-string 0.066667 0
+G air-string 1.716667 1
+L air-string 0.3 A1
+L air-string 0.566667 A2
+L air-string 0.816667 A3
+L air-string 1.433333 -
+C air-starfall Tethers 3
+E air-starfall 0 press jump
+E air-starfall 0.4 release jump
+E air-starfall 0.3 press L
+E air-starfall 0.35 release L
+E air-starfall 0.5 press H
+E air-starfall 0.55 release H
+G air-starfall 0.066667 0
+G air-starfall 0.833333 1
+L air-starfall 0.3 A1
+L air-starfall 0.566667 SF
+L air-starfall 1.433333 -

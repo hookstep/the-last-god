@@ -1,0 +1,2342 @@
+{
+ "buses": {
+  "Effects": {
+   "limiter_db": -1.0
+  },
+  "Foley": {},
+  "Interface": {},
+  "Ambience": {},
+  "Voice": {}
+ },
+ "events": {
+  "step.snow": {
+   "bus": "Foley",
+   "group": "step",
+   "cap": 6,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_snow_0",
+      "step_snow_1",
+      "step_snow_2",
+      "step_snow_3",
+      "step_snow_4"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "step.ice": {
+   "bus": "Foley",
+   "group": "step",
+   "cap": 6,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_ice_0",
+      "step_ice_1",
+      "step_ice_2",
+      "step_ice_3",
+      "step_ice_4"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "step.ash": {
+   "bus": "Foley",
+   "group": "step",
+   "cap": 6,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_ash_0",
+      "step_ash_1",
+      "step_ash_2",
+      "step_ash_3",
+      "step_ash_4"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "step.stone": {
+   "bus": "Foley",
+   "group": "step",
+   "cap": 6,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_stone_0",
+      "step_stone_1",
+      "step_stone_2",
+      "step_stone_3",
+      "step_stone_4"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "step.wood": {
+   "bus": "Foley",
+   "group": "step",
+   "cap": 6,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_wood_0",
+      "step_wood_1",
+      "step_wood_2",
+      "step_wood_3",
+      "step_wood_4"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "step.giant": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 5000,
+   "layers": [
+    {
+     "takes": [
+      "step_giant_0",
+      "step_giant_1",
+      "step_giant_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "scuff": {
+   "bus": "Foley",
+   "group": "step",
+   "cap": 6,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "scuff_0",
+      "scuff_1",
+      "scuff_2"
+     ],
+     "vol": 0.9,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "jump": {
+   "bus": "Foley",
+   "group": "body",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "jump_0",
+      "jump_1",
+      "jump_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    },
+    {
+     "takes": [
+      "cloth_0",
+      "cloth_1",
+      "cloth_2",
+      "cloth_3"
+     ],
+     "vol": 0.6,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "ember_step": {
+   "bus": "Effects",
+   "group": "body",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "ember_step_0",
+      "ember_step_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "land.soft": {
+   "bus": "Foley",
+   "group": "body",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "land_soft_0",
+      "land_soft_1",
+      "land_soft_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "land.hard": {
+   "bus": "Foley",
+   "group": "body",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "land_hard_0",
+      "land_hard_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    },
+    {
+     "takes": [
+      "chain_rattle_0",
+      "chain_rattle_1",
+      "chain_rattle_2",
+      "chain_rattle_3"
+     ],
+     "vol": 0.6,
+     "jitter": 1.5,
+     "delay": 0.03
+    }
+   ]
+  },
+  "roll": {
+   "bus": "Foley",
+   "group": "body",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "roll_0",
+      "roll_1",
+      "roll_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    },
+    {
+     "takes": [
+      "chain_rattle_0",
+      "chain_rattle_1",
+      "chain_rattle_2",
+      "chain_rattle_3"
+     ],
+     "vol": 0.5,
+     "jitter": 1.5,
+     "delay": 0.08
+    }
+   ]
+  },
+  "sidestep": {
+   "bus": "Foley",
+   "group": "body",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "sidestep_0",
+      "sidestep_1",
+      "sidestep_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "guard_up": {
+   "bus": "Foley",
+   "group": "body",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "guard_up_0",
+      "guard_up_1"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "block": {
+   "bus": "Effects",
+   "group": "defence",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "block_0",
+      "block_1",
+      "block_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "parry": {
+   "bus": "Effects",
+   "group": "defence",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "parry_0",
+      "parry_1",
+      "parry_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.6
+    }
+   ]
+  },
+  "hurt": {
+   "bus": "Effects",
+   "group": "defence",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "hurt_0",
+      "hurt_1",
+      "hurt_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "guard_break": {
+   "bus": "Effects",
+   "group": "defence",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "guard_break"
+     ],
+     "vol": 1.0,
+     "jitter": 0.5
+    }
+   ]
+  },
+  "perfect_dodge": {
+   "bus": "Effects",
+   "group": "defence",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "perfect_dodge"
+     ],
+     "vol": 1.0,
+     "jitter": 0.3
+    }
+   ]
+  },
+  "glide": {
+   "bus": "Foley",
+   "group": "loop",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "glide_loop"
+     ],
+     "vol": 0.8,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "gear": {
+   "bus": "Foley",
+   "group": "gear",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "cloth_0",
+      "cloth_1",
+      "cloth_2",
+      "cloth_3"
+     ],
+     "vol": 0.6,
+     "jitter": 1.5
+    },
+    {
+     "takes": [
+      "chain_rattle_0",
+      "chain_rattle_1",
+      "chain_rattle_2",
+      "chain_rattle_3"
+     ],
+     "vol": 0.45,
+     "jitter": 1.5
+    }
+   ],
+   "subtle": true
+  },
+  "swing.light": {
+   "bus": "Effects",
+   "group": "swing",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "whoosh_light_0",
+      "whoosh_light_1",
+      "whoosh_light_2",
+      "whoosh_light_3"
+     ],
+     "vol": 1.0,
+     "jitter": 1.2
+    }
+   ]
+  },
+  "swing.heavy": {
+   "bus": "Effects",
+   "group": "swing",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "whoosh_heavy_0",
+      "whoosh_heavy_1",
+      "whoosh_heavy_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "swing.sword": {
+   "bus": "Effects",
+   "group": "swing",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "whoosh_sword_0",
+      "whoosh_sword_1",
+      "whoosh_sword_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "hook_out": {
+   "bus": "Effects",
+   "group": "swing",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "hook_out_0",
+      "hook_out_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "hook_bite": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "hook_bite_0",
+      "hook_bite_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "haul.sing": {
+   "bus": "Effects",
+   "group": "haul",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ice_sing_0",
+      "ice_sing_1",
+      "ice_sing_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "haul.heave": {
+   "bus": "Effects",
+   "group": "haul",
+   "cap": 6,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ice_answer_a"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    },
+    {
+     "takes": [
+      "hull_heave_0",
+      "hull_heave_1"
+     ],
+     "vol": 0.8,
+     "jitter": 0.6
+    }
+   ]
+  },
+  "haul.heave_2": {
+   "bus": "Effects",
+   "group": "haul",
+   "cap": 6,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ice_answer_d"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    },
+    {
+     "takes": [
+      "hull_heave_0",
+      "hull_heave_1"
+     ],
+     "vol": 0.8,
+     "jitter": 0.6
+    }
+   ]
+  },
+  "haul.heave_3": {
+   "bus": "Effects",
+   "group": "haul",
+   "cap": 6,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ice_answer_aa"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    },
+    {
+     "takes": [
+      "hull_heave_0",
+      "hull_heave_1"
+     ],
+     "vol": 0.8,
+     "jitter": 0.6
+    }
+   ]
+  },
+  "haul.miss": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_wood_0",
+      "impact_wood_1",
+      "impact_wood_2"
+     ],
+     "vol": 0.4,
+     "jitter": 0.6
+    },
+    {
+     "takes": [
+      "chain_rattle_0",
+      "chain_rattle_1",
+      "chain_rattle_2",
+      "chain_rattle_3"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "haul.drop": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "chain_rattle_0",
+      "chain_rattle_1",
+      "chain_rattle_2",
+      "chain_rattle_3"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    },
+    {
+     "takes": [
+      "clank_0",
+      "clank_1",
+      "clank_2"
+     ],
+     "vol": 0.3,
+     "jitter": 1.0,
+     "delay": 0.05
+    },
+    {
+     "takes": [
+      "chain_rattle_0",
+      "chain_rattle_1",
+      "chain_rattle_2",
+      "chain_rattle_3"
+     ],
+     "vol": 0.9,
+     "jitter": 1.0,
+     "delay": 0.09
+    },
+    {
+     "takes": [
+      "clank_0",
+      "clank_1",
+      "clank_2"
+     ],
+     "vol": 0.15,
+     "jitter": 1.5,
+     "delay": 0.21
+    },
+    {
+     "takes": [
+      "chain_rattle_0",
+      "chain_rattle_1",
+      "chain_rattle_2",
+      "chain_rattle_3"
+     ],
+     "vol": 0.7,
+     "jitter": 1.2,
+     "delay": 0.2
+    }
+   ]
+  },
+  "ice.solid": {
+   "bus": "Effects",
+   "group": "ice",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "ice_crack_0",
+      "ice_crack_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.7
+    }
+   ]
+  },
+  "ice.hollow": {
+   "bus": "Effects",
+   "group": "ice",
+   "cap": 4,
+   "falloff": 4500,
+   "layers": [
+    {
+     "takes": [
+      "ice_groan_0",
+      "ice_groan_1",
+      "ice_groan_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.5
+    }
+   ]
+  },
+  "ice.creak": {
+   "bus": "Effects",
+   "group": "ice",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "ice_give"
+     ],
+     "vol": 1.0,
+     "jitter": 0.3
+    }
+   ]
+  },
+  "ice.break": {
+   "bus": "Effects",
+   "group": "ice",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "ice_crack_0",
+      "ice_crack_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    },
+    {
+     "takes": [
+      "ground_crack_0",
+      "ground_crack_1"
+     ],
+     "vol": 0.8,
+     "jitter": 0.6
+    },
+    {
+     "takes": [
+      "water_close"
+     ],
+     "vol": 1.0,
+     "jitter": 0.6,
+     "delay": 0.06
+    }
+   ]
+  },
+  "ice.water": {
+   "bus": "Effects",
+   "group": "ice",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "water_close"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "ice.lanterns": {
+   "bus": "Effects",
+   "group": "ice",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "ice_groan_0",
+      "ice_groan_1",
+      "ice_groan_2"
+     ],
+     "vol": 0.45,
+     "jitter": 0.3
+    },
+    {
+     "takes": [
+      "drowned_rise"
+     ],
+     "vol": 0.5,
+     "jitter": 0.4,
+     "delay": 0.15
+    }
+   ]
+  },
+  "lights.north": {
+   "bus": "Effects",
+   "group": "lights",
+   "cap": 3,
+   "falloff": 9000,
+   "layers": [
+    {
+     "takes": [
+      "light_north"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "sea.drag": {
+   "bus": "Effects",
+   "group": "loop",
+   "cap": 4,
+   "falloff": 4500,
+   "layers": [
+    {
+     "takes": [
+      "hull_slide_loop"
+     ],
+     "vol": 0.7,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "oar.stroke": {
+   "bus": "Foley",
+   "group": "oar",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "oar_stroke_0",
+      "oar_stroke_1",
+      "oar_stroke_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.4
+    }
+   ]
+  },
+  "water.lap": {
+   "bus": "Foley",
+   "group": "oar",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "water_lap_0",
+      "water_lap_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "tether_swing": {
+   "bus": "Effects",
+   "group": "swing",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "tether_swing_0",
+      "tether_swing_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "zip": {
+   "bus": "Effects",
+   "group": "swing",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "zip_rush"
+     ],
+     "vol": 1.0,
+     "jitter": 0.5
+    }
+   ]
+  },
+  "spin": {
+   "bus": "Effects",
+   "group": "loop",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "spin_loop"
+     ],
+     "vol": 0.8,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "hit.flesh": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_flesh_0",
+      "impact_flesh_1",
+      "impact_flesh_2",
+      "impact_flesh_3"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "hit.armor": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_armor_0",
+      "impact_armor_1",
+      "impact_armor_2",
+      "impact_armor_3"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "hit.ice": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_ice_0",
+      "impact_ice_1",
+      "impact_ice_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "hit.wood": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_wood_0",
+      "impact_wood_1",
+      "impact_wood_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "hit.shield": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_shield_0",
+      "impact_shield_1",
+      "impact_shield_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "hit.flesh_heavy": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_flesh_heavy_0",
+      "impact_flesh_heavy_1",
+      "impact_flesh_heavy_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "hit.weapon_chain": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_fire_0",
+      "impact_fire_1",
+      "impact_fire_2"
+     ],
+     "vol": 0.8,
+     "jitter": 1.2
+    }
+   ]
+  },
+  "hit.weapon_sword": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_sword_0",
+      "impact_sword_1",
+      "impact_sword_2"
+     ],
+     "vol": 0.8,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "kill": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "kill_0",
+      "kill_1",
+      "kill_2"
+     ],
+     "vol": 0.6,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "finisher": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "finisher"
+     ],
+     "vol": 1.0,
+     "jitter": 0.3
+    }
+   ]
+  },
+  "slam": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "slam_0",
+      "slam_1",
+      "slam_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    },
+    {
+     "takes": [
+      "ground_crack_0",
+      "ground_crack_1"
+     ],
+     "vol": 0.6,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "foe.tell": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 4500,
+   "layers": [
+    {
+     "takes": [
+      "foe_windup_0",
+      "foe_windup_1",
+      "foe_windup_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "foe.tell_heavy": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 5000,
+   "layers": [
+    {
+     "takes": [
+      "foe_windup_heavy_0",
+      "foe_windup_heavy_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.6
+    }
+   ]
+  },
+  "foe.swing": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "whoosh_foe_0",
+      "whoosh_foe_1",
+      "whoosh_foe_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "foe.death": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "foe_death_0",
+      "foe_death_1",
+      "foe_death_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "foe.bodyfall": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "bodyfall_0",
+      "bodyfall_1",
+      "bodyfall_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "thorn_erupt": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "thorn_erupt_0",
+      "thorn_erupt_1"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "drowned_rise": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "drowned_rise"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "frost_spray": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "frost_spray"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "lantern_break": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "lantern_break"
+     ],
+     "vol": 1.0,
+     "jitter": 0.6
+    }
+   ]
+  },
+  "surge": {
+   "bus": "Effects",
+   "group": "fire",
+   "cap": 3,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "fire_surge_0",
+      "fire_surge_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "fury.ignite": {
+   "bus": "Effects",
+   "group": "fire",
+   "cap": 3,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "fury_ignite"
+     ],
+     "vol": 1.0,
+     "jitter": 0.3
+    }
+   ]
+  },
+  "fury.end": {
+   "bus": "Effects",
+   "group": "fire",
+   "cap": 3,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "fury_end"
+     ],
+     "vol": 1.0,
+     "jitter": 0.3
+    }
+   ]
+  },
+  "fury.loop": {
+   "bus": "Effects",
+   "group": "loop",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "fury_loop"
+     ],
+     "vol": 0.7,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.move": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_move"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.select": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_select"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.back": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_back"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.pause_in": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_pause_in"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.pause_out": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_pause_out"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.lock_on": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_lock_on"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.lock_off": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_lock_off"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.weapon_swap": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_weapon_swap"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.objective": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_objective"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.toast": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_toast"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.heartbeat": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_heartbeat"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "ui.stamina_empty": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 4,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_stamina_empty"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "amb.village": {
+   "bus": "Ambience",
+   "group": "bed",
+   "cap": 2,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "amb_village_loop"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "amb.gorge": {
+   "bus": "Ambience",
+   "group": "bed",
+   "cap": 2,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "amb_gorge_loop"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "amb.lake": {
+   "bus": "Ambience",
+   "group": "bed",
+   "cap": 2,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "amb_lake_loop"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "amb.cinderwood": {
+   "bus": "Ambience",
+   "group": "bed",
+   "cap": 2,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "amb_cinderwood_loop"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "amb.spot_ice": {
+   "bus": "Ambience",
+   "group": "spot",
+   "cap": 3,
+   "falloff": 6000,
+   "layers": [
+    {
+     "takes": [
+      "amb_ice_groan_0",
+      "amb_ice_groan_1",
+      "amb_ice_groan_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "amb.spot_wood": {
+   "bus": "Ambience",
+   "group": "spot",
+   "cap": 3,
+   "falloff": 6000,
+   "layers": [
+    {
+     "takes": [
+      "amb_wood_creak_0",
+      "amb_wood_creak_1",
+      "amb_wood_creak_2"
+     ],
+     "vol": 1.0,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "amb.spot_gust": {
+   "bus": "Ambience",
+   "group": "spot",
+   "cap": 3,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "amb_wind_gust_0",
+      "amb_wind_gust_1"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "foestep.snow": {
+   "bus": "Foley",
+   "group": "foe_step",
+   "cap": 4,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_snow_0",
+      "step_snow_1",
+      "step_snow_2",
+      "step_snow_3",
+      "step_snow_4"
+     ],
+     "vol": 0.7,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "foestep.ice": {
+   "bus": "Foley",
+   "group": "foe_step",
+   "cap": 4,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_ice_0",
+      "step_ice_1",
+      "step_ice_2",
+      "step_ice_3",
+      "step_ice_4"
+     ],
+     "vol": 0.7,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "foestep.ash": {
+   "bus": "Foley",
+   "group": "foe_step",
+   "cap": 4,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_ash_0",
+      "step_ash_1",
+      "step_ash_2",
+      "step_ash_3",
+      "step_ash_4"
+     ],
+     "vol": 0.7,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "foestep.stone": {
+   "bus": "Foley",
+   "group": "foe_step",
+   "cap": 4,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_stone_0",
+      "step_stone_1",
+      "step_stone_2",
+      "step_stone_3",
+      "step_stone_4"
+     ],
+     "vol": 0.7,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "foestep.wood": {
+   "bus": "Foley",
+   "group": "foe_step",
+   "cap": 4,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_wood_0",
+      "step_wood_1",
+      "step_wood_2",
+      "step_wood_3",
+      "step_wood_4"
+     ],
+     "vol": 0.7,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "hammer.whoosh": {
+   "bus": "Effects",
+   "group": "swing",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "whoosh_heavy_0",
+      "whoosh_heavy_1",
+      "whoosh_heavy_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.6,
+     "pitch": -4.0
+    }
+   ]
+  },
+  "hammer.impact": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_flesh_heavy_0",
+      "impact_flesh_heavy_1",
+      "impact_flesh_heavy_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.6,
+     "pitch": -3.0
+    },
+    {
+     "takes": [
+      "impact_armor_0",
+      "impact_armor_1",
+      "impact_armor_2",
+      "impact_armor_3"
+     ],
+     "vol": 0.7,
+     "jitter": 0.8,
+     "pitch": -5.0
+    }
+   ]
+  },
+  "hammer.slam": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "slam_0",
+      "slam_1",
+      "slam_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.6,
+     "pitch": -3.0
+    },
+    {
+     "takes": [
+      "ground_crack_0",
+      "ground_crack_1"
+     ],
+     "vol": 0.9,
+     "jitter": 0.8,
+     "pitch": -2.0
+    }
+   ]
+  },
+  "hammer.clang": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_shield_0",
+      "impact_shield_1",
+      "impact_shield_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.6,
+     "pitch": -2.0
+    },
+    {
+     "takes": [
+      "impact_armor_0",
+      "impact_armor_1",
+      "impact_armor_2",
+      "impact_armor_3"
+     ],
+     "vol": 0.8,
+     "jitter": 0.8,
+     "pitch": -4.0
+    }
+   ]
+  },
+  "shell.glance": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_shield_0",
+      "impact_shield_1",
+      "impact_shield_2"
+     ],
+     "vol": 0.9,
+     "jitter": 1.2,
+     "pitch": 3.0
+    }
+   ]
+  },
+  "shell.crack": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 6,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "impact_ice_0",
+      "impact_ice_1",
+      "impact_ice_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8,
+     "pitch": -2.0
+    },
+    {
+     "takes": [
+      "ground_crack_0",
+      "ground_crack_1"
+     ],
+     "vol": 0.8,
+     "jitter": 0.8,
+     "pitch": 1.0
+    }
+   ]
+  },
+  "finisher.prompt": {
+   "bus": "Interface",
+   "group": "ui",
+   "cap": 6,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "ui_lock_on"
+     ],
+     "vol": 0.9,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "step.sand": {
+   "bus": "Foley",
+   "group": "step",
+   "cap": 6,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_sand_0",
+      "step_sand_1",
+      "step_sand_2",
+      "step_sand_3",
+      "step_sand_4"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "step.sand_wet": {
+   "bus": "Foley",
+   "group": "step",
+   "cap": 6,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_sand_wet_0",
+      "step_sand_wet_1",
+      "step_sand_wet_2",
+      "step_sand_wet_3"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "foestep.sand": {
+   "bus": "Foley",
+   "group": "foe_step",
+   "cap": 4,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_sand_0",
+      "step_sand_1",
+      "step_sand_2",
+      "step_sand_3",
+      "step_sand_4"
+     ],
+     "vol": 0.7,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "foestep.sand_wet": {
+   "bus": "Foley",
+   "group": "foe_step",
+   "cap": 4,
+   "falloff": 2500,
+   "layers": [
+    {
+     "takes": [
+      "step_sand_wet_0",
+      "step_sand_wet_1",
+      "step_sand_wet_2",
+      "step_sand_wet_3"
+     ],
+     "vol": 0.7,
+     "jitter": 1.5
+    }
+   ]
+  },
+  "amb.vault": {
+   "bus": "Ambience",
+   "group": "bed",
+   "cap": 2,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "amb_vault_loop"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "amb.shore": {
+   "bus": "Ambience",
+   "group": "bed",
+   "cap": 2,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "amb_shore_loop"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "amb.rain": {
+   "bus": "Ambience",
+   "group": "bed",
+   "cap": 2,
+   "falloff": 0,
+   "layers": [
+    {
+     "takes": [
+      "amb_rain_loop"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "iron.bite": {
+   "bus": "Effects",
+   "group": "iron",
+   "cap": 3,
+   "falloff": 4500,
+   "layers": [
+    {
+     "takes": [
+      "iron_bite_0",
+      "iron_bite_1",
+      "iron_bite_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.7
+    }
+   ]
+  },
+  "chain.taut": {
+   "bus": "Effects",
+   "group": "iron",
+   "cap": 3,
+   "falloff": 4500,
+   "layers": [
+    {
+     "takes": [
+      "chain_taut_0",
+      "chain_taut_1",
+      "chain_taut_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.7
+    }
+   ]
+  },
+  "chain.haul": {
+   "bus": "Effects",
+   "group": "iron",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "chain_haul_0",
+      "chain_haul_1",
+      "chain_haul_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "chain.fall": {
+   "bus": "Effects",
+   "group": "iron",
+   "cap": 3,
+   "falloff": 4500,
+   "layers": [
+    {
+     "takes": [
+      "chain_fall_0",
+      "chain_fall_1",
+      "chain_fall_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.6
+    }
+   ]
+  },
+  "bull.bellow": {
+   "bus": "Effects",
+   "group": "bull_voice",
+   "cap": 3,
+   "falloff": 9000,
+   "layers": [
+    {
+     "takes": [
+      "bull_bellow_0",
+      "bull_bellow_1",
+      "bull_bellow_2",
+      "bull_bellow_3"
+     ],
+     "vol": 1.0,
+     "jitter": 0.7
+    }
+   ]
+  },
+  "bull.grunt": {
+   "bus": "Effects",
+   "group": "bull_voice",
+   "cap": 3,
+   "falloff": 5500,
+   "layers": [
+    {
+     "takes": [
+      "bull_grunt_0",
+      "bull_grunt_1",
+      "bull_grunt_2",
+      "bull_grunt_3",
+      "bull_grunt_4"
+     ],
+     "vol": 1.0,
+     "jitter": 0.9
+    }
+   ]
+  },
+  "bull.snort": {
+   "bus": "Effects",
+   "group": "bull_voice",
+   "cap": 3,
+   "falloff": 6000,
+   "layers": [
+    {
+     "takes": [
+      "bull_snort_0",
+      "bull_snort_1",
+      "bull_snort_2",
+      "bull_snort_3",
+      "bull_snort_4"
+     ],
+     "vol": 1.0,
+     "jitter": 0.9
+    }
+   ]
+  },
+  "bull.huff": {
+   "bus": "Effects",
+   "group": "bull_breath",
+   "cap": 2,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "bull_huff_0",
+      "bull_huff_1",
+      "bull_huff_2",
+      "bull_huff_3",
+      "bull_huff_4",
+      "bull_huff_5"
+     ],
+     "vol": 1.0,
+     "jitter": 1.0
+    }
+   ]
+  },
+  "bull.rest": {
+   "bus": "Effects",
+   "group": "bull_breath",
+   "cap": 2,
+   "falloff": 3000,
+   "layers": [
+    {
+     "takes": [
+      "bull_rest_0",
+      "bull_rest_1",
+      "bull_rest_2",
+      "bull_rest_3"
+     ],
+     "vol": 1.0,
+     "jitter": 0.7
+    }
+   ]
+  },
+  "bull.walk": {
+   "bus": "Effects",
+   "group": "hoof",
+   "cap": 4,
+   "falloff": 3500,
+   "layers": [
+    {
+     "takes": [
+      "bull_walk_0",
+      "bull_walk_1",
+      "bull_walk_2",
+      "bull_walk_3",
+      "bull_walk_4",
+      "bull_walk_5"
+     ],
+     "vol": 1.0,
+     "jitter": 1.2
+    }
+   ]
+  },
+  "bull.run": {
+   "bus": "Effects",
+   "group": "hoof",
+   "cap": 4,
+   "falloff": 6000,
+   "layers": [
+    {
+     "takes": [
+      "bull_run_0",
+      "bull_run_1",
+      "bull_run_2",
+      "bull_run_3",
+      "bull_run_4",
+      "bull_run_5",
+      "bull_run_6",
+      "bull_run_7"
+     ],
+     "vol": 0.75,
+     "jitter": 1.2
+    }
+   ]
+  },
+  "bull.skid": {
+   "bus": "Effects",
+   "group": "hoof",
+   "cap": 4,
+   "falloff": 5000,
+   "layers": [
+    {
+     "takes": [
+      "bull_skid_0",
+      "bull_skid_1",
+      "bull_skid_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "horn.shield": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 5000,
+   "layers": [
+    {
+     "takes": [
+      "horn_shield_0",
+      "horn_shield_1",
+      "horn_shield_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "horn.wood": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 5000,
+   "layers": [
+    {
+     "takes": [
+      "horn_wood_0",
+      "horn_wood_1",
+      "horn_wood_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  },
+  "gate.burst": {
+   "bus": "Effects",
+   "group": "hit",
+   "cap": 8,
+   "falloff": 10000,
+   "layers": [
+    {
+     "takes": [
+      "gate_burst_0",
+      "gate_burst_1"
+     ],
+     "vol": 1.0,
+     "jitter": 0.4
+    }
+   ]
+  },
+  "war.drum": {
+   "bus": "Effects",
+   "group": "drum",
+   "cap": 6,
+   "falloff": 7500,
+   "layers": [
+    {
+     "takes": [
+      "war_drum_0",
+      "war_drum_1",
+      "war_drum_2",
+      "war_drum_3",
+      "war_drum_4",
+      "war_drum_5"
+     ],
+     "vol": 0.6,
+     "jitter": 0.5
+    }
+   ]
+  },
+  "sand.drag": {
+   "bus": "Effects",
+   "group": "loop",
+   "cap": 4,
+   "falloff": 3000,
+   "layers": [
+    {
+     "takes": [
+      "sand_drag_loop"
+     ],
+     "vol": 1.0,
+     "jitter": 0.0
+    }
+   ]
+  },
+  "sand.fall": {
+   "bus": "Effects",
+   "group": "foe",
+   "cap": 6,
+   "falloff": 4500,
+   "layers": [
+    {
+     "takes": [
+      "sand_fall_0",
+      "sand_fall_1",
+      "sand_fall_2"
+     ],
+     "vol": 1.0,
+     "jitter": 0.8
+    }
+   ]
+  }
+ },
+ "places": {
+  "L_Chapter1_Village": {
+   "bed": "village",
+   "vol": 0.8,
+   "spots": [
+    "amb.spot_gust"
+   ]
+  },
+  "L_Chapter2_Rimegorge": {
+   "bed": "gorge",
+   "vol": 0.8,
+   "on_ice": "lake",
+   "spots": [
+    "amb.spot_ice",
+    "amb.spot_gust"
+   ]
+  },
+  "L_Chapter3_Cinderwood": {
+   "bed": "cinderwood",
+   "vol": 0.8,
+   "spots": [
+    "amb.spot_wood",
+    "amb.spot_gust"
+   ]
+  },
+  "coast": {
+   "bed": "coast",
+   "vol": 0.8
+  },
+  "road": {
+   "bed": "yard",
+   "vol": 0.35
+  },
+  "yard": {
+   "bed": "yard",
+   "vol": 0.8
+  },
+  "vault": {
+   "bed": "vault",
+   "vol": 0.8
+  },
+  "shore": {
+   "bed": "shore",
+   "vol": 0.8
+  },
+  "rain": {
+   "bed": "rain",
+   "vol": 0.8
+  }
+ }
+}

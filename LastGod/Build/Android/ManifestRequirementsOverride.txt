@@ -1,0 +1,19 @@
+<!-- These lines replace the engine's requirement block. INTERNET is a normal permission without a prompt; the game plays fully
+     offline. -->
+<!-- Play offers the game only to phones that can run it. UE 5.8 runs Vulkan when the phone reports Vulkan 1.1
+     and a device profile allows it, else OpenGL, which it starts only on ES 3.2 ("Unable to run on this device" below that).
+     Vulkan 1.1 is required; ES 3.0 is the floor so ES 3.0/3.1 phones with Vulkan see it. Vulkan 1.1 phones that UE keeps on
+     OpenGL by profile (Adreno 5xx, Adreno 6xx and Mali-G7x on Android 9, Mali-T8xx, PowerVR GE8/GT7, Tegra) are ES 3.2 GPUs.
+     ES 3.2 phones without Vulkan 1.1 no longer see the game (decided). -->
+<uses-feature android:glEsVersion="0x00030000" android:required="true" />
+<uses-feature android:name="android.hardware.touchscreen" android:required="true" />
+<uses-feature android:name="android.hardware.screen.landscape" android:required="true" />
+<uses-feature android:name="android.hardware.vulkan.version" android:version="0x401000" android:required="true" />
+<uses-permission android:name="android.permission.WAKE_LOCK" />
+<uses-permission android:name="android.permission.VIBRATE" />
+<uses-permission android:name="android.permission.INTERNET" />
+<!-- UE 5.8's GameApplication registers a network callback at start and dies without ACCESS_NETWORK_STATE (a normal permission: no prompt, no data) -->
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.ACCESS_WIFI_STATE" tools:node="remove" />
+<uses-permission android:name="com.android.vending.CHECK_LICENSE" tools:node="remove" />
+<uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove" />

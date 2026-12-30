@@ -1,0 +1,43 @@
+name: Does not run
+description: try.py, a build or the sandbox stops on your computer (or works on a system we have not tried)
+labels: ["kind: build", "new"]
+body:
+  - type: markdown
+    attributes:
+      value: You are perhaps the first with this kind of computer, so thank you for telling us. Fill in what you can. Half of it is fine.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What did you run?
+      options:
+        - python3 try.py fight
+        - python3 try.py (the tests)
+        - The build with Unreal Engine 5.8
+        - The sandbox in the Unreal editor
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your system
+      placeholder: Windows 11, Ubuntu 24.04, macOS 15 on Apple silicon ...
+    validations:
+      required: true
+  - type: input
+    id: compiler
+    attributes:
+      label: Your compiler
+      description: The first line of "clang++ --version" or "g++ --version". For Unreal, the version of Xcode or Visual Studio.
+  - type: textarea
+    id: output
+    attributes:
+      label: What it said
+      description: Paste the text, please, not a picture of it. The last fifty lines are enough. Take out your name if it stands in a folder.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: Did you try something already?

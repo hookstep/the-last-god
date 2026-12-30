@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2026 HookStep and contributors. THE LAST GOD.
+     SPDX-License-Identifier: MPL-2.0
+     This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
+     distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. -->
+<!-- the Play Games Services project id, empty here: put your own if you add the sign-in. -->
+<resources>
+	<string name="lg_games_app_id" translatable="false"></string>
+	<!-- the name the phone's notification settings show for the story reminder's channel (the engine's
+	     LocalNotificationReceiver reads UEPushChannel; without it the channel is called "ue4-push-notification-channel") -->
+	<string name="UEPushChannel">Story reminder</string>
+</resources>

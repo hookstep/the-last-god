@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2026 HookStep and contributors. THE LAST GOD.
+     SPDX-License-Identifier: MPL-2.0
+     This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
+     distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. -->
+<!-- Android 12+ backup rules: the save slots only (Saved/SaveGames: Part1.sav, Settings.sav), to the cloud
+     backup and to a new phone. Caches, logs and the chapter / HD packs are not included. Same list as lg_backup_rules.xml. -->
+<data-extraction-rules>
+	<cloud-backup>
+		<include domain="file" path="UnrealGame/LastGod/LastGod/Saved/SaveGames/" />
+	</cloud-backup>
+	<device-transfer>
+		<include domain="file" path="UnrealGame/LastGod/LastGod/Saved/SaveGames/" />
+	</device-transfer>
+</data-extraction-rules>

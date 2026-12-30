@@ -1,0 +1,30 @@
+name: An idea
+description: Something new, or a change that players would feel. Ask here before you spend a weekend on it
+labels: ["kind: idea", "new"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: What is missing, or what is annoying now?
+      description: For whom? For players, or for people who work with this code?
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: What would you do?
+      description: A few sentences. Which files would it touch? docs/WHERE-TO-CHANGE.md helps.
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: How would we see that it works?
+      description: A test, the example in the terminal, the sandbox?
+  - type: checkboxes
+    id: self
+    attributes:
+      label: Would you make it yourself?
+      options:
+        - label: "Yes"
+        - label: Yes, with some help

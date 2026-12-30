@@ -1,0 +1,28 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Sandbox",
+	"Description": "A grey floor, the hero and three foes made of simple shapes, moved by the game's own rules. For work in the editor only.",
+	"Category": "Game",
+	"CreatedBy": "HookStep and contributors",
+	"EnabledByDefault": false,
+	"CanContainContent": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "LGSandbox",
+			"Type": "UncookedOnly",
+			"LoadingPhase": "PostDefault",
+			"TargetAllowList": [
+				"Editor"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true
+		}
+	]
+}

@@ -1,0 +1,11 @@
+Name,DisplayName,Input,Unlock,Group,Line
+jump,Ash Leap,Space,start,Traversal,Jump 1.6 m; hold for higher (2.15 m).
+double,Ember Step,Space in the air,start,Traversal,"A second jump off a burst of embers, 1.2 m higher."
+glide,Cinder Drift,hold Space while falling,start,Traversal,Fall slowly on trailing sparks; drains stamina.
+roll,Ash Roll,tap Shift (or L),start,Defense,Roll clear; cancels any attack after its contact.
+slip,Cinder Slip,roll at the last instant,start,Defense,"A perfect dodge: time slows, breath returns, the attacker stays open."
+sidestep,Flicker Step,double-tap a direction,start,Defense,A quick 2 m sidestep that keeps the foe in front.
+guard,Shackle Guard,hold Q,start,Defense,Cross the chains to block blows from the front.
+parry,Shackle Snap,Q just before a blow lands,start,Defense,Turn the blow aside and leave the attacker reeling.
+fury,Ash Fury,R or Shift+Q (meter full),start,Rage,"10 s of burning rage: more damage, bigger fire, nothing staggers Arin."
+surge,Ember Surge,F,fire,Ember,A cone of fire 12 m ahead; burns the thorn seal.

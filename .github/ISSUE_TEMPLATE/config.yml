@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A question, or help with your first change
+    url: https://github.com/hookstep/the-last-god/discussions/categories/q-a
+    about: Ask in the Discussions. No question is too small, and your English does not have to be perfect.
+  - name: A problem in the game on your phone
+    url: https://hookstep.in/contact
+    about: This place is for the code. If the game itself makes trouble, write to us here and name your phone.
+  - name: A weakness that somebody could misuse
+    url: https://github.com/hookstep/the-last-god/security/advisories/new
+    about: Please tell us in private, not in an issue.

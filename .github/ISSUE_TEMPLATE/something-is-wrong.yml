@@ -1,0 +1,30 @@
+name: Something is wrong
+description: A rule, a test, a comment or a document in this repository is wrong
+labels: ["kind: bug", "new"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where is it?
+      description: The file, and the line or the function
+      placeholder: LGCore/LGPit.h, the way out of a pit
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what should happen?
+      description: With numbers, if you have them
+    validations:
+      required: true
+  - type: textarea
+    id: see
+    attributes:
+      label: How can we see it too?
+      description: A small test that fails is the best answer. A command and what it printed is good. "I only read the code" is fine too, then say so.
+  - type: checkboxes
+    id: mend
+    attributes:
+      label: Do you want to mend it?
+      options:
+        - label: Yes, I send a pull request

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2026 HookStep and contributors. THE LAST GOD.
+     SPDX-License-Identifier: MPL-2.0
+     This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
+     distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. -->
+<!-- Android Auto Backup (Android 6-11; Android 12+ reads lg_data_extraction_rules.xml). Only the save slots go
+     to the player's Google backup: Part1.sav (the story) and Settings.sav, in Saved/SaveGames under the app's files dir.
+     An include list backs up nothing else, so the logs, the shader and pipeline caches, the downloaded chapter and HD packs
+     and Saved/TierHD stay out (they come back from Play or are rebuilt). Wired by LastGod_UPL.xml (androidManifestUpdates). -->
+<full-backup-content>
+	<include domain="file" path="UnrealGame/LastGod/LastGod/Saved/SaveGames/" />
+</full-backup-content>

@@ -1,0 +1,432 @@
+{
+ "hit": [
+  {
+   "system": "/Game/VFX/NS_HitCore.NS_HitCore",
+   "scale": 0.75,
+   "weightScale": 0.9,
+   "along": -45
+  },
+  {
+   "system": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst.NS_Spark_Burst",
+   "scale": 1.3,
+   "weightScale": 1.4
+  },
+  {
+   "system": "/Game/NiagaraExamples/FX_Weapons/Impacts/NS_Impact_Concrete.NS_Impact_Concrete",
+   "scale": 0.55,
+   "weightScale": 0.6
+  },
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 0.7,
+   "weightScale": 0.9,
+   "ground": true,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/NiagaraExamples/FX_Weapons/Impacts/NS_Impact_Concrete.NS_Impact_Concrete",
+   "scale": 0.9,
+   "weightScale": 0.8,
+   "minWeight": 0.45,
+   "ground": true,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/VFX/NS_HitSmoke.NS_HitSmoke",
+   "scale": 0.8,
+   "weightScale": 0.9,
+   "ground": true,
+   "faceBlow": false,
+   "up": 25
+  }
+ ],
+ "hitGround": [],
+ "crack": [
+  {
+   "system": "/Game/NiagaraExamples/FX_Weapons/Impacts/NS_Impact_Concrete.NS_Impact_Concrete",
+   "scale": 1.5,
+   "ground": true,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst.NS_Spark_Burst",
+   "scale": 1.6,
+   "ground": true,
+   "up": 20,
+   "faceBlow": false
+  }
+ ],
+ "shockwave": [
+  {
+   "system": "/Game/NiagaraExamples/FX_Weapons/Impacts/NS_Impact_Concrete.NS_Impact_Concrete",
+   "scale": 3.4,
+   "ground": true,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst.NS_Spark_Burst",
+   "scale": 3.0,
+   "ground": true,
+   "up": 30,
+   "faceBlow": false
+  }
+ ],
+ "replace": {
+  "NS_Fire": "/Game/NiagaraExamples/FX_Misc/NS_Fire.NS_Fire"
+ },
+ "fury": [
+  {
+   "system": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst.NS_Spark_Burst",
+   "scale": 2.6,
+   "weightScale": 0.0
+  },
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 1.8,
+   "weightScale": 0.0,
+   "ground": true,
+   "faceBlow": false
+  }
+ ],
+ "furyAura": [
+  {
+   "system": "/Game/NiagaraExamples/FX_Misc/NS_Fire.NS_Fire",
+   "scale": 0.22
+  }
+ ],
+ "mardunMist": [
+  {
+   "system": "/Game/VFX/NS_ColdMist.NS_ColdMist",
+   "scale": 0.8,
+   "faceBlow": false,
+   "ground": true,
+   "up": 10
+  }
+ ],
+ "mardunHit": [
+  {
+   "system": "/Game/VFX/NS_IceBurst.NS_IceBurst",
+   "scale": 1.2,
+   "weightScale": 0.5
+  },
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 0.8,
+   "weightScale": 0.6
+  },
+  {
+   "system": "/Game/VFX/NS_Steam.NS_Steam",
+   "scale": 0.6,
+   "weightScale": 0.2,
+   "faceBlow": false
+  }
+ ],
+ "thornCore": [
+  {
+   "system": "/Game/VFX/NS_CoreEmbers.NS_CoreEmbers",
+   "scale": 1.0,
+   "faceBlow": false
+  }
+ ],
+ "thornHit": [
+  {
+   "system": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst.NS_Spark_Burst",
+   "scale": 1.2,
+   "weightScale": 0.8
+  },
+  {
+   "system": "/Game/VFX/NS_EmberImpact.NS_EmberImpact",
+   "scale": 1.5,
+   "weightScale": 0.8
+  }
+ ],
+ "veyrFlame": [
+  {
+   "system": "/Game/VFX/NS_HollowFlame.NS_HollowFlame",
+   "scale": 1.0,
+   "faceBlow": false
+  }
+ ],
+ "veyrHit": [
+  {
+   "system": "/Game/NiagaraExamples/FX_Weapons/Impacts/NS_Impact_Metal.NS_Impact_Metal",
+   "scale": 1.7,
+   "weightScale": 0.8
+  },
+  {
+   "system": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst.NS_Spark_Burst",
+   "scale": 1.3,
+   "weightScale": 0.8
+  }
+ ],
+ "mardunSlam": [
+  {
+   "system": "/Game/VFX/NS_IceBurst.NS_IceBurst",
+   "scale": 2.2,
+   "ground": true,
+   "up": 60,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/VFX/NS_IceBurst.NS_IceBurst",
+   "scale": 3.0,
+   "ground": true,
+   "up": 20,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 4.0,
+   "ground": true,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/VFX/NS_Steam.NS_Steam",
+   "scale": 0.7,
+   "ground": true,
+   "up": 40,
+   "faceBlow": false
+  }
+ ],
+ "mardunWave": [
+  {
+   "system": "/Game/VFX/NS_IceBurst.NS_IceBurst",
+   "scale": 1.6,
+   "ground": true,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 2.2,
+   "ground": true,
+   "faceBlow": false
+  }
+ ],
+ "thornSlam": [
+  {
+   "system": "/Game/VFX/NS_EmberImpact.NS_EmberImpact",
+   "scale": 2.6,
+   "weightScale": 0.6,
+   "ground": false,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/NiagaraExamples/FX_Sparks/NS_Spark_Burst.NS_Spark_Burst",
+   "scale": 3.2,
+   "weightScale": 0.0
+  },
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 2.4,
+   "weightScale": 0.0,
+   "ground": true,
+   "faceBlow": false
+  }
+ ],
+ "thornFire": [
+  {
+   "system": "/Game/VFX/NS_FireClean.NS_FireClean",
+   "scale": 1.0,
+   "faceBlow": false
+  }
+ ],
+ "drownedHit": [
+  {
+   "system": "/Game/VFX/NS_IceBurst.NS_IceBurst",
+   "scale": 1.0,
+   "weightScale": 0.4,
+   "ground": false,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 0.6,
+   "weightScale": 0.3,
+   "ground": true,
+   "faceBlow": false
+  },
+  {
+   "system": "/Game/VFX/NS_Steam.NS_Steam",
+   "scale": 0.45,
+   "weightScale": 0.2,
+   "ground": false,
+   "faceBlow": false
+  }
+ ],
+ "bloodRed": [
+  {
+   "system": "/Game/VFX/NS_BloodSpurt.NS_BloodSpurt",
+   "scale": 0.9,
+   "weightScale": 0.3,
+   "ground": false,
+   "faceBlow": true
+  }
+ ],
+ "bloodDark": [
+  {
+   "system": "/Game/VFX/NS_BloodDark.NS_BloodDark",
+   "scale": 0.9,
+   "weightScale": 0.3,
+   "ground": false,
+   "faceBlow": true
+  }
+ ],
+ "bloodIchor": [
+  {
+   "system": "/Game/VFX/NS_IchorSpurt.NS_IchorSpurt",
+   "scale": 0.9,
+   "weightScale": 0.3,
+   "ground": false,
+   "faceBlow": true
+  }
+ ],
+ "bloodStone": [
+  {
+   "system": "/Game/VFX/NS_StoneDust.NS_StoneDust",
+   "scale": 0.9,
+   "weightScale": 0.3,
+   "ground": false,
+   "faceBlow": true
+  }
+ ],
+ "bloodIce": [
+  {
+   "system": "/Game/VFX/NS_IceShards.NS_IceShards",
+   "scale": 0.9,
+   "weightScale": 0.3,
+   "ground": false,
+   "faceBlow": true
+  }
+ ],
+ "guardSpark": [
+  {
+   "system": "/Game/VFX/NS_BrandSparks.NS_BrandSparks",
+   "scale": 0.55,
+   "weightScale": 0.0,
+   "ground": false,
+   "faceBlow": true
+  }
+ ],
+ "dbSandKick": [
+  {
+   "system": "/Game/VFX/NS_SandKick.NS_SandKick",
+   "scale": 1.0,
+   "faceBlow": false
+  }
+ ],
+ "dbSandPuff": [
+  {
+   "system": "/Game/VFX/NS_SandPuff.NS_SandPuff",
+   "scale": 1.0,
+   "faceBlow": false
+  }
+ ],
+ "dbSandCloud": [
+  {
+   "system": "/Game/VFX/NS_SandCloud.NS_SandCloud",
+   "scale": 1.0,
+   "faceBlow": false
+  }
+ ],
+ "dbSandPlume": [
+  {
+   "system": "/Game/VFX/NS_SandPlume.NS_SandPlume",
+   "scale": 1.0,
+   "faceBlow": false
+  }
+ ],
+ "dbSandBurst": [
+  {
+   "system": "/Game/VFX/NS_SandBurst.NS_SandBurst",
+   "scale": 1.0,
+   "faceBlow": true
+  }
+ ],
+ "dbGrit": [
+  {
+   "system": "/Game/VFX/NS_GritHit.NS_GritHit",
+   "scale": 1.0,
+   "faceBlow": true
+  }
+ ],
+ "dbBlood": [
+  {
+   "system": "/Game/VFX/NS_BloodHit.NS_BloodHit",
+   "scale": 1.0,
+   "faceBlow": true
+  }
+ ],
+ "dbSpark": [
+  {
+   "system": "/Game/VFX/NS_YardSparks.NS_YardSparks",
+   "scale": 1.0,
+   "faceBlow": true
+  }
+ ],
+ "flame": {
+  "Edge": 0.08,
+  "Soft": 0.1,
+  "Tip": [0.34, 0.035, 0.004],
+  "Body": [5.2, 1.2, 0.0],
+  "Yellow": [13.0, 4.6, 0.05],
+  "Foot": [34.0, 19.0, 1.2]
+ },
+ "iceRise": [
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 0.7,
+   "weightScale": 0.0,
+   "ground": true,
+   "faceBlow": false,
+   "up": 5
+  }
+ ],
+ "iceSolid": [
+  {
+   "system": "/Game/VFX/NS_IceShards.NS_IceShards",
+   "scale": 0.7,
+   "weightScale": 0.0,
+   "ground": true,
+   "faceBlow": false,
+   "up": 8
+  }
+ ],
+ "iceHollow": [
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 0.4,
+   "weightScale": 0.0,
+   "ground": true,
+   "faceBlow": false,
+   "up": 5
+  }
+ ],
+ "iceBreak": [
+  {
+   "system": "/Game/VFX/NS_IceBurst.NS_IceBurst",
+   "scale": 1.0,
+   "weightScale": 0.0,
+   "ground": true,
+   "faceBlow": false,
+   "up": 10
+  },
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 1.0,
+   "weightScale": 0.0,
+   "ground": true,
+   "faceBlow": false,
+   "up": 5
+  }
+ ],
+ "waterSplash": [
+  {
+   "system": "/Game/VFX/NS_SnowKick.NS_SnowKick",
+   "scale": 1.2,
+   "weightScale": 0.0,
+   "ground": false,
+   "faceBlow": false,
+   "up": 10
+  }
+ ]
+}

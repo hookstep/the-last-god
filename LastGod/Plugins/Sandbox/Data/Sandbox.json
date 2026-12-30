@@ -1,0 +1,9 @@
+{
+	"note": "What stands in the sandbox. Save this file while you play: the round starts again with the new numbers. distance is in metres, angle in degrees (0 is straight ahead of the hero, 90 is to his right). kind is a name from ELGFoeKind in LGTypes.h.",
+	"hero": { "health": 100, "fire": true, "hammer": true },
+	"foes": [
+		{ "kind": "Raider", "health": 75, "distance": 8, "angle": -25 },
+		{ "kind": "Shieldbearer", "health": 90, "distance": 10, "angle": 5 },
+		{ "kind": "Warden", "health": 60, "distance": 12, "angle": 35 }
+	]
+}

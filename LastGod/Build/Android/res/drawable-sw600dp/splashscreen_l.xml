@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2026 HookStep and contributors. THE LAST GOD.
+     SPDX-License-Identifier: MPL-2.0
+     This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
+     distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. -->
+<!-- as drawable/splashscreen_l.xml, larger: tablets and unfolded phones, 600 dp and up on their short side -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:drawable="@android:color/black"/>
+	<item android:width="896dp" android:height="504dp" android:gravity="center">
+		<bitmap android:src="@drawable/lg_start" android:gravity="fill" android:filter="true"/>
+	</item>
+</layer-list>

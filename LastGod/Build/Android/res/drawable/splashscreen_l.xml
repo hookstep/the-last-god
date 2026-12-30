@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2026 HookStep and contributors. THE LAST GOD.
+     SPDX-License-Identifier: MPL-2.0
+     This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not
+     distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. -->
+<!-- the first picture of the game (the engine's file of the same name shows splashscreen_landscape at 1920 dp: a phone is 640 to 960 wide
+     and saw its middle, "THE LAST"). Here it is 640 x 360 dp in the middle on every phone, the whole title with room on both sides
+     (values for 600 dp and up, tablets and unfolded phones, in drawable-sw600dp). lg_start lies in drawable-nodpi: read as it is, not three times as large. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+	<item android:drawable="@android:color/black"/>
+	<item android:width="640dp" android:height="360dp" android:gravity="center">
+		<bitmap android:src="@drawable/lg_start" android:gravity="fill" android:filter="true"/>
+	</item>
+</layer-list>

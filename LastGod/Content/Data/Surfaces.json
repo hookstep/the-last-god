@@ -1,0 +1,149 @@
+{
+ "defaults": {
+  "L_Chapter1_Village": "snow",
+  "L_Chapter2_Rimegorge": "snow",
+  "L_Chapter3_Cinderwood": "ash"
+ },
+ "rules": [
+  {
+   "match": "lakeice",
+   "surface": "ice"
+  },
+  {
+   "match": "pullblock",
+   "surface": "ice"
+  },
+  {
+   "match": "boulder",
+   "surface": "stone"
+  },
+  {
+   "match": "firepit",
+   "surface": "stone"
+  },
+  {
+   "match": "trunk",
+   "surface": "wood"
+  },
+  {
+   "match": "tree",
+   "surface": "wood"
+  },
+  {
+   "match": "ice",
+   "surface": "ice"
+  },
+  {
+   "match": "frozen",
+   "surface": "ice"
+  },
+  {
+   "match": "lake",
+   "surface": "ice"
+  },
+  {
+   "match": "glass",
+   "surface": "ice"
+  },
+  {
+   "match": "plank",
+   "surface": "wood"
+  },
+  {
+   "match": "wood",
+   "surface": "wood"
+  },
+  {
+   "match": "bridge",
+   "surface": "wood"
+  },
+  {
+   "match": "deck",
+   "surface": "wood"
+  },
+  {
+   "match": "board",
+   "surface": "wood"
+  },
+  {
+   "match": "floor",
+   "surface": "wood"
+  },
+  {
+   "match": "log",
+   "surface": "wood"
+  },
+  {
+   "match": "hut",
+   "surface": "wood"
+  },
+  {
+   "match": "pier",
+   "surface": "wood"
+  },
+  {
+   "match": "sledge",
+   "surface": "wood"
+  },
+  {
+   "match": "stone",
+   "surface": "stone"
+  },
+  {
+   "match": "rock",
+   "surface": "stone"
+  },
+  {
+   "match": "cliff",
+   "surface": "stone"
+  },
+  {
+   "match": "ruin",
+   "surface": "stone"
+  },
+  {
+   "match": "slab",
+   "surface": "stone"
+  },
+  {
+   "match": "stair",
+   "surface": "stone"
+  },
+  {
+   "match": "step",
+   "surface": "stone"
+  },
+  {
+   "match": "cairn",
+   "surface": "stone"
+  },
+  {
+   "match": "altar",
+   "surface": "stone"
+  },
+  {
+   "match": "seal",
+   "surface": "stone"
+  },
+  {
+   "match": "ash",
+   "surface": "ash"
+  },
+  {
+   "match": "cinder",
+   "surface": "ash"
+  },
+  {
+   "match": "burn",
+   "surface": "ash"
+  },
+  {
+   "match": "charred",
+   "surface": "ash"
+  },
+  {
+   "match": "snow",
+   "surface": "snow"
+  }
+ ]
+}
